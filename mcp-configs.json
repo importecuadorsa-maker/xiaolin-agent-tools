@@ -1,0 +1,135 @@
+{
+  "schema_version": "1.0",
+  "erc8004_agent_id": 1241949,
+  "erc8021_builder_code": "bc_x8zpkdrf",
+  "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+  "network": "eip155:8453",
+  "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+  "service_count": 10,
+  "paid_endpoint_count": 29,
+  "clients": {
+    "cursor_claude_cline_mcpServers": {
+      "x402-bounty-shield": {
+        "url": "https://x402-bounty-shield.xiaolin-tools.workers.dev/mcp"
+      },
+      "x402-base-guard": {
+        "url": "https://x402-base-guard.xiaolin-tools.workers.dev/mcp"
+      },
+      "x402-agent-trust": {
+        "url": "https://x402-agent-trust.xiaolin-tools.workers.dev/mcp"
+      },
+      "x402-sec-edgar": {
+        "url": "https://x402-sec-edgar.xiaolin-tools.workers.dev/mcp"
+      },
+      "x402-llm-web": {
+        "url": "https://x402-llm-web.xiaolin-tools.workers.dev/mcp"
+      },
+      "x402-pkg-shield": {
+        "url": "https://x402-pkg-shield.xiaolin-tools.workers.dev/mcp"
+      },
+      "x402-live-docs": {
+        "url": "https://x402-live-docs.xiaolin-tools.workers.dev/mcp"
+      },
+      "x402-crypto-intel": {
+        "url": "https://x402-crypto-intel.xiaolin-tools.workers.dev/mcp"
+      },
+      "x402-domain-intel": {
+        "url": "https://x402-domain-intel.xiaolin-tools.workers.dev/mcp"
+      },
+      "x402-biotech-intel": {
+        "url": "https://x402-biotech-intel.xiaolin-tools.workers.dev/mcp"
+      }
+    },
+    "piprail_mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@piprail/mcp"
+      ],
+      "recommended_discovery_urls": [
+        "https://x402-bounty-shield.xiaolin-tools.workers.dev",
+        "https://x402-base-guard.xiaolin-tools.workers.dev",
+        "https://x402-agent-trust.xiaolin-tools.workers.dev",
+        "https://x402-sec-edgar.xiaolin-tools.workers.dev",
+        "https://x402-llm-web.xiaolin-tools.workers.dev",
+        "https://x402-pkg-shield.xiaolin-tools.workers.dev",
+        "https://x402-live-docs.xiaolin-tools.workers.dev",
+        "https://x402-crypto-intel.xiaolin-tools.workers.dev",
+        "https://x402-domain-intel.xiaolin-tools.workers.dev",
+        "https://x402-biotech-intel.xiaolin-tools.workers.dev"
+      ]
+    }
+  },
+  "servers": {
+    "x402-bounty-shield": {
+      "transport": "streamable-http",
+      "url": "https://x402-bounty-shield.xiaolin-tools.workers.dev/mcp",
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96"
+    },
+    "x402-base-guard": {
+      "transport": "streamable-http",
+      "url": "https://x402-base-guard.xiaolin-tools.workers.dev/mcp",
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96"
+    },
+    "x402-agent-trust": {
+      "transport": "streamable-http",
+      "url": "https://x402-agent-trust.xiaolin-tools.workers.dev/mcp",
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96"
+    },
+    "x402-sec-edgar": {
+      "transport": "streamable-http",
+      "url": "https://x402-sec-edgar.xiaolin-tools.workers.dev/mcp",
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96"
+    },
+    "x402-llm-web": {
+      "transport": "streamable-http",
+      "url": "https://x402-llm-web.xiaolin-tools.workers.dev/mcp",
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96"
+    },
+    "x402-pkg-shield": {
+      "transport": "streamable-http",
+      "url": "https://x402-pkg-shield.xiaolin-tools.workers.dev/mcp",
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96"
+    },
+    "x402-live-docs": {
+      "transport": "streamable-http",
+      "url": "https://x402-live-docs.xiaolin-tools.workers.dev/mcp",
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96"
+    },
+    "x402-crypto-intel": {
+      "transport": "streamable-http",
+      "url": "https://x402-crypto-intel.xiaolin-tools.workers.dev/mcp",
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96"
+    },
+    "x402-domain-intel": {
+      "transport": "streamable-http",
+      "url": "https://x402-domain-intel.xiaolin-tools.workers.dev/mcp",
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96"
+    },
+    "x402-biotech-intel": {
+      "transport": "streamable-http",
+      "url": "https://x402-biotech-intel.xiaolin-tools.workers.dev/mcp",
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96"
+    }
+  }
+}

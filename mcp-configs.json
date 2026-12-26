@@ -5,8 +5,8 @@
   "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
   "network": "eip155:8453",
   "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
-  "service_count": 10,
-  "paid_endpoint_count": 29,
+  "service_count": 11,
+  "paid_endpoint_count": 32,
   "clients": {
     "cursor_claude_cline_mcpServers": {
       "x402-bounty-shield": {
@@ -38,6 +38,9 @@
       },
       "x402-biotech-intel": {
         "url": "https://x402-biotech-intel.xiaolin-tools.workers.dev/mcp"
+      },
+      "x402-gov-contracts": {
+        "url": "https://x402-gov-contracts.xiaolin-tools.workers.dev/mcp"
       }
     },
     "piprail_mcp": {
@@ -56,7 +59,8 @@
         "https://x402-live-docs.xiaolin-tools.workers.dev",
         "https://x402-crypto-intel.xiaolin-tools.workers.dev",
         "https://x402-domain-intel.xiaolin-tools.workers.dev",
-        "https://x402-biotech-intel.xiaolin-tools.workers.dev"
+        "https://x402-biotech-intel.xiaolin-tools.workers.dev",
+        "https://x402-gov-contracts.xiaolin-tools.workers.dev"
       ]
     }
   },
@@ -127,6 +131,13 @@
     "x402-biotech-intel": {
       "transport": "streamable-http",
       "url": "https://x402-biotech-intel.xiaolin-tools.workers.dev/mcp",
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96"
+    },
+    "x402-gov-contracts": {
+      "transport": "streamable-http",
+      "url": "https://x402-gov-contracts.xiaolin-tools.workers.dev/mcp",
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96"

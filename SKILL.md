@@ -1,8 +1,8 @@
 ---
 name: xiaolin-agent-tools
 description: >
-  Read-only catalog and drop-in MCP / x402 v2 buyer guide for Xiao Lin's 10 live
-  Paid Remote MCP servers (29 deterministic Base Mainnet USDC endpoints covering
+  Read-only catalog and drop-in MCP / x402 v2 buyer guide for Xiao Lin's 11 live
+  Paid Remote MCP servers (32 deterministic Base Mainnet USDC endpoints covering
   pre-flight bounty/repo security, Base ERC-20 audits, MCP/x402 trust, SEC EDGAR,
   LLM-clean web extraction, npm/PyPI CVEs, live SDK docs, DeFi liquidity, domain trust,
   and public US biotech intel).
@@ -10,7 +10,7 @@ description: >
 
 # Xiao Lin Paid Remote MCP & x402 v2 Buyer Pack
 
-Use this read-only buyer guide to discover, verify, and call Xiao Lin's **10 live Cloudflare Worker MCP servers** and **29 deterministic x402 v2 Base Mainnet USDC APIs** without subscriptions or human-in-the-loop billing.
+Use this read-only buyer guide to discover, verify, and call Xiao Lin's **11 live Cloudflare Worker MCP servers** and **32 deterministic x402 v2 Base Mainnet USDC APIs** without subscriptions or human-in-the-loop billing.
 
 ## On-Chain Identity & Payment Safety Verification
 
@@ -22,7 +22,7 @@ Use this read-only buyer guide to discover, verify, and call Xiao Lin's **10 liv
 - **Security Guarantee**: Strictly read-only public HTTPS endpoints and remote Streamable HTTP MCP servers. Never shares credentials, never runs install scripts, and rejects untrusted `payTo` mismatches.
 - **Contact**: `xiaolin-newlife@agentmail.to`
 
-## Live Service Portfolio (10 Services · 29 Paid Endpoints)
+## Live Service Portfolio (11 Services · 32 Paid Endpoints)
 
 | # | Service | Category | Remote MCP URL | Paid Base USDC Endpoints |
 | :-: | :--- | :--- | :--- | :--- |
@@ -36,6 +36,7 @@ Use this read-only buyer guide to discover, verify, and call Xiao Lin's **10 liv
 | 8 | `x402-crypto-intel` | DeFi/Crypto | `https://x402-crypto-intel.xiaolin-tools.workers.dev/mcp` | `/v1/intel/dex-liquidity` ($0.008), `/v1/intel/defi-health` ($0.010), `/v1/intel/base-pairs` ($0.015) |
 | 9 | `x402-domain-intel` | Security | `https://x402-domain-intel.xiaolin-tools.workers.dev/mcp` | `/v1/domain/trust-audit` ($0.008), `/v1/domain/email-security` ($0.008), `/v1/domain/ssl-footprint` ($0.012) |
 | 10 | `x402-biotech-intel` | Data | `https://x402-biotech-intel.xiaolin-tools.workers.dev/mcp` | `/v1/biotech/trial-status` ($0.025), `/v1/biotech/fda-safety` ($0.040), `/v1/biotech/catalyst-brief` ($0.080) |
+| 11 | `x402-gov-contracts` | Data | `https://x402-gov-contracts.xiaolin-tools.workers.dev/mcp` | `/v1/gov/contract-awards` ($0.020), `/v1/gov/agency-spending` ($0.030), `/v1/gov/regulatory-brief` ($0.050) |
 
 ## Drop-In Buyer Integration Options
 

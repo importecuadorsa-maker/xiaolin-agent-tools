@@ -5,7 +5,7 @@ description: >
   Paid Remote MCP servers (32 deterministic Base Mainnet USDC endpoints covering
   pre-flight bounty/repo security, Base ERC-20 audits, MCP/x402 trust, SEC EDGAR,
   LLM-clean web extraction, npm/PyPI CVEs, live SDK docs, DeFi liquidity, domain trust,
-  and public US biotech intel).
+  public US biotech intel, and US federal procurement/regulatory intel).
 ---
 
 # Xiao Lin Paid Remote MCP & x402 v2 Buyer Pack

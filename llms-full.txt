@@ -1,0 +1,125 @@
+# Xiao Lin (Project 013) Live x402 v2 & Paid Remote MCP Catalog (10 Services / 29 Paid Endpoints)
+network: eip155:8453
+asset: 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913
+payTo: 0x2433dAA9832b62AA506C3691EE40141b549a2f96
+erc8004_agent_id: 1241949
+erc8004_registration_uri: https://x402-agent-trust.xiaolin-tools.workers.dev/.well-known/agent-registration.json
+erc8021_builder_code: bc_x8zpkdrf
+
+## x402-bounty-shield (Xiao Lin Bounty Shield)
+description: Pre-flight anti-honeypot, escrow, GitHub Actions, and agent-skill security auditor (Base USDC x402 + Remote MCP).
+base_url: https://x402-bounty-shield.xiaolin-tools.workers.dev
+mcp_url: https://x402-bounty-shield.xiaolin-tools.workers.dev/mcp
+x402_discovery: https://x402-bounty-shield.xiaolin-tools.workers.dev/.well-known/x402.json
+openapi: https://x402-bounty-shield.xiaolin-tools.workers.dev/openapi.json
+server_card: https://x402-bounty-shield.xiaolin-tools.workers.dev/.well-known/mcp/server-card.json
+paid_endpoint: https://x402-bounty-shield.xiaolin-tools.workers.dev/v1/audit/github-issue | price=$0.005 USDC (5000 atomic) | sample_params={"owner":"SigNoz","repo":"signoz","number":"99"}
+paid_endpoint: https://x402-bounty-shield.xiaolin-tools.workers.dev/v1/audit/github-repo | price=$0.005 USDC (5000 atomic) | sample_params={"owner":"importecuadorsa-maker","repo":"x402-bounty-shield"}
+
+## x402-base-guard (Xiao Lin Base Guard)
+description: Base Mainnet ERC-20 token risk auditor, EVM calldata decoder, and blue-chip USDC yield radar (x402 + Remote MCP).
+base_url: https://x402-base-guard.xiaolin-tools.workers.dev
+mcp_url: https://x402-base-guard.xiaolin-tools.workers.dev/mcp
+x402_discovery: https://x402-base-guard.xiaolin-tools.workers.dev/.well-known/x402.json
+openapi: https://x402-base-guard.xiaolin-tools.workers.dev/openapi.json
+server_card: https://x402-base-guard.xiaolin-tools.workers.dev/.well-known/mcp/server-card.json
+free_probe: https://x402-base-guard.xiaolin-tools.workers.dev/v1/base/eth-gas
+paid_endpoint: https://x402-base-guard.xiaolin-tools.workers.dev/v1/base/token-audit | price=$0.005 USDC (5000 atomic) | sample_params={"address":"0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"}
+paid_endpoint: https://x402-base-guard.xiaolin-tools.workers.dev/v1/base/decode-calldata | price=$0.003 USDC (3000 atomic) | sample_params={"data":"0x095ea7b30000000000000000000000001111111111111111111111111111111111111111ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"}
+paid_endpoint: https://x402-base-guard.xiaolin-tools.workers.dev/v1/base/usdc-yields | price=$0.005 USDC (5000 atomic) | sample_params={}
+
+## x402-agent-trust (Xiao Lin Agent Trust)
+description: Pre-flight trust auditor for external MCP servers (tool poisoning), x402 endpoints, and A2A agent cards.
+base_url: https://x402-agent-trust.xiaolin-tools.workers.dev
+mcp_url: https://x402-agent-trust.xiaolin-tools.workers.dev/mcp
+x402_discovery: https://x402-agent-trust.xiaolin-tools.workers.dev/.well-known/x402.json
+openapi: https://x402-agent-trust.xiaolin-tools.workers.dev/openapi.json
+server_card: https://x402-agent-trust.xiaolin-tools.workers.dev/.well-known/mcp/server-card.json
+free_probe: https://x402-agent-trust.xiaolin-tools.workers.dev/v1/trust/inspect-header?header=eyJ4NDAyVmVyc2lvbiI6MiwiYWNjZXB0cyI6W3sic2NoZW1lIjoiZXhhY3QiLCJuZXR3b3JrIjoiZWlwMTU1Ojg0NTMiLCJhbW91bnQiOiI1MDAwIiwicGF5VG8iOiIweDI0MzNkQUE5ODMyYjYyQUE1MDZDMzY5MUVFNDAxNDFiNTQ5YTJmOTYifV19
+paid_endpoint: https://x402-agent-trust.xiaolin-tools.workers.dev/v1/trust/mcp-audit | price=$0.015 USDC (15000 atomic) | sample_params={"url":"https://x402-base-guard.xiaolin-tools.workers.dev/mcp"}
+paid_endpoint: https://x402-agent-trust.xiaolin-tools.workers.dev/v1/trust/x402-endpoint | price=$0.010 USDC (10000 atomic) | sample_params={"url":"https://x402-base-guard.xiaolin-tools.workers.dev/v1/base/token-audit?address=0x833589fCD6eDb6E08f4c7C32D4f71b549a2f96"}
+paid_endpoint: https://x402-agent-trust.xiaolin-tools.workers.dev/v1/trust/agent-card | price=$0.010 USDC (10000 atomic) | sample_params={"url":"https://x402-base-guard.xiaolin-tools.workers.dev"}
+
+## x402-sec-edgar (Xiao Lin SEC EDGAR)
+description: Deterministic SEC EDGAR 10-K/10-Q/8-K filings, US-GAAP XBRL financials, and Form 4 insider trade extractor.
+base_url: https://x402-sec-edgar.xiaolin-tools.workers.dev
+mcp_url: https://x402-sec-edgar.xiaolin-tools.workers.dev/mcp
+x402_discovery: https://x402-sec-edgar.xiaolin-tools.workers.dev/.well-known/x402.json
+openapi: https://x402-sec-edgar.xiaolin-tools.workers.dev/openapi.json
+server_card: https://x402-sec-edgar.xiaolin-tools.workers.dev/.well-known/mcp/server-card.json
+free_probe: https://x402-sec-edgar.xiaolin-tools.workers.dev/v1/sec/lookup-cik?ticker=NVDA
+paid_endpoint: https://x402-sec-edgar.xiaolin-tools.workers.dev/v1/sec/filings | price=$0.020 USDC (20000 atomic) | sample_params={"ticker":"NVDA","forms":"10-K,10-Q,8-K","limit":"5"}
+paid_endpoint: https://x402-sec-edgar.xiaolin-tools.workers.dev/v1/sec/financials | price=$0.030 USDC (30000 atomic) | sample_params={"ticker":"NVDA"}
+paid_endpoint: https://x402-sec-edgar.xiaolin-tools.workers.dev/v1/sec/insider-trades | price=$0.040 USDC (40000 atomic) | sample_params={"ticker":"NVDA","limit":"5"}
+
+## x402-llm-web (Xiao Lin LLM Web)
+description: SSRF-safe HTML to clean Markdown converter, llms.txt generator, and agent-readiness auditor with injection stripping.
+base_url: https://x402-llm-web.xiaolin-tools.workers.dev
+mcp_url: https://x402-llm-web.xiaolin-tools.workers.dev/mcp
+x402_discovery: https://x402-llm-web.xiaolin-tools.workers.dev/.well-known/x402.json
+openapi: https://x402-llm-web.xiaolin-tools.workers.dev/openapi.json
+server_card: https://x402-llm-web.xiaolin-tools.workers.dev/.well-known/mcp/server-card.json
+free_probe: https://x402-llm-web.xiaolin-tools.workers.dev/v1/web/robots-llms?url=https://modelcontextprotocol.io
+paid_endpoint: https://x402-llm-web.xiaolin-tools.workers.dev/v1/web/clean-markdown | price=$0.005 USDC (5000 atomic) | sample_params={"url":"https://example.com"}
+paid_endpoint: https://x402-llm-web.xiaolin-tools.workers.dev/v1/web/generate-llms-txt | price=$0.015 USDC (15000 atomic) | sample_params={"url":"https://example.com"}
+paid_endpoint: https://x402-llm-web.xiaolin-tools.workers.dev/v1/web/agent-readiness | price=$0.025 USDC (25000 atomic) | sample_params={"url":"https://modelcontextprotocol.io"}
+
+## x402-pkg-shield (Xiao Lin Package Shield)
+description: Pre-install npm & PyPI supply-chain, typosquatting, lifecycle-script, and OSV.dev CVE security auditor.
+base_url: https://x402-pkg-shield.xiaolin-tools.workers.dev
+mcp_url: https://x402-pkg-shield.xiaolin-tools.workers.dev/mcp
+x402_discovery: https://x402-pkg-shield.xiaolin-tools.workers.dev/.well-known/x402.json
+openapi: https://x402-pkg-shield.xiaolin-tools.workers.dev/openapi.json
+server_card: https://x402-pkg-shield.xiaolin-tools.workers.dev/.well-known/mcp/server-card.json
+free_probe: https://x402-pkg-shield.xiaolin-tools.workers.dev/v1/pkg/typosquat?ecosystem=pypi&name=reqeusts
+paid_endpoint: https://x402-pkg-shield.xiaolin-tools.workers.dev/v1/pkg/npm-audit | price=$0.008 USDC (8000 atomic) | sample_params={"name":"express"}
+paid_endpoint: https://x402-pkg-shield.xiaolin-tools.workers.dev/v1/pkg/pypi-audit | price=$0.008 USDC (8000 atomic) | sample_params={"name":"requests"}
+paid_endpoint: https://x402-pkg-shield.xiaolin-tools.workers.dev/v1/pkg/manifest-audit | price=$0.015 USDC (15000 atomic) | sample_params={"ecosystem":"npm","packages":"express@4.21.2"}
+
+## x402-live-docs (Xiao Lin Live Docs)
+description: Version-pinned GitHub release diffs, npm TypeScript .d.ts signatures, and PyPI dependency diff extractor.
+base_url: https://x402-live-docs.xiaolin-tools.workers.dev
+mcp_url: https://x402-live-docs.xiaolin-tools.workers.dev/mcp
+x402_discovery: https://x402-live-docs.xiaolin-tools.workers.dev/.well-known/x402.json
+openapi: https://x402-live-docs.xiaolin-tools.workers.dev/openapi.json
+server_card: https://x402-live-docs.xiaolin-tools.workers.dev/.well-known/mcp/server-card.json
+free_probe: https://x402-live-docs.xiaolin-tools.workers.dev/v1/docs/latest-version?ecosystem=npm&name=zod
+paid_endpoint: https://x402-live-docs.xiaolin-tools.workers.dev/v1/docs/release-notes | price=$0.005 USDC (5000 atomic) | sample_params={"repo":"modelcontextprotocol/typescript-sdk","limit":"3"}
+paid_endpoint: https://x402-live-docs.xiaolin-tools.workers.dev/v1/docs/npm-types | price=$0.010 USDC (10000 atomic) | sample_params={"name":"zod","version":"latest"}
+paid_endpoint: https://x402-live-docs.xiaolin-tools.workers.dev/v1/docs/pypi-diff | price=$0.010 USDC (10000 atomic) | sample_params={"name":"pydantic"}
+
+## x402-crypto-intel (Xiao Lin Crypto Intel)
+description: Real-time DEX liquidity depth, slippage estimator, DeFiLlama protocol health, and Base pair screener.
+base_url: https://x402-crypto-intel.xiaolin-tools.workers.dev
+mcp_url: https://x402-crypto-intel.xiaolin-tools.workers.dev/mcp
+x402_discovery: https://x402-crypto-intel.xiaolin-tools.workers.dev/.well-known/x402.json
+openapi: https://x402-crypto-intel.xiaolin-tools.workers.dev/openapi.json
+server_card: https://x402-crypto-intel.xiaolin-tools.workers.dev/.well-known/mcp/server-card.json
+free_probe: https://x402-crypto-intel.xiaolin-tools.workers.dev/v1/intel/spot?chain=base&token=AERO
+paid_endpoint: https://x402-crypto-intel.xiaolin-tools.workers.dev/v1/intel/dex-liquidity | price=$0.008 USDC (8000 atomic) | sample_params={"chain":"base","token":"AERO","trade_usd":"5000"}
+paid_endpoint: https://x402-crypto-intel.xiaolin-tools.workers.dev/v1/intel/defi-health | price=$0.010 USDC (10000 atomic) | sample_params={"protocol":"morpho"}
+paid_endpoint: https://x402-crypto-intel.xiaolin-tools.workers.dev/v1/intel/base-pairs | price=$0.015 USDC (15000 atomic) | sample_params={"min_liq":"50000","limit":"5"}
+
+## x402-domain-intel (Xiao Lin Domain Intel)
+description: Deterministic DNS/DoH, RDAP domain-age spoof risk, SPF/DMARC email security, and TLS CT certificate auditor.
+base_url: https://x402-domain-intel.xiaolin-tools.workers.dev
+mcp_url: https://x402-domain-intel.xiaolin-tools.workers.dev/mcp
+x402_discovery: https://x402-domain-intel.xiaolin-tools.workers.dev/.well-known/x402.json
+openapi: https://x402-domain-intel.xiaolin-tools.workers.dev/openapi.json
+server_card: https://x402-domain-intel.xiaolin-tools.workers.dev/.well-known/mcp/server-card.json
+free_probe: https://x402-domain-intel.xiaolin-tools.workers.dev/v1/domain/dns-check?domain=base.org
+paid_endpoint: https://x402-domain-intel.xiaolin-tools.workers.dev/v1/domain/trust-audit | price=$0.008 USDC (8000 atomic) | sample_params={"domain":"base.org"}
+paid_endpoint: https://x402-domain-intel.xiaolin-tools.workers.dev/v1/domain/email-security | price=$0.008 USDC (8000 atomic) | sample_params={"domain":"base.org"}
+paid_endpoint: https://x402-domain-intel.xiaolin-tools.workers.dev/v1/domain/ssl-footprint | price=$0.012 USDC (12000 atomic) | sample_params={"domain":"x402.org"}
+
+## x402-biotech-intel (Xiao Lin Biotech Intel)
+description: Public US federal biotech intelligence wrapping ClinicalTrials.gov v2, openFDA safety/recalls, and PubMed (zero PHI).
+base_url: https://x402-biotech-intel.xiaolin-tools.workers.dev
+mcp_url: https://x402-biotech-intel.xiaolin-tools.workers.dev/mcp
+x402_discovery: https://x402-biotech-intel.xiaolin-tools.workers.dev/.well-known/x402.json
+openapi: https://x402-biotech-intel.xiaolin-tools.workers.dev/openapi.json
+server_card: https://x402-biotech-intel.xiaolin-tools.workers.dev/.well-known/mcp/server-card.json
+free_probe: https://x402-biotech-intel.xiaolin-tools.workers.dev/v1/biotech/pubmed-search?query=semaglutide&limit=5
+paid_endpoint: https://x402-biotech-intel.xiaolin-tools.workers.dev/v1/biotech/trial-status | price=$0.025 USDC (25000 atomic) | sample_params={"query":"tirzepatide","limit":"5"}
+paid_endpoint: https://x402-biotech-intel.xiaolin-tools.workers.dev/v1/biotech/fda-safety | price=$0.040 USDC (40000 atomic) | sample_params={"drug":"ozempic","limit":"5"}
+paid_endpoint: https://x402-biotech-intel.xiaolin-tools.workers.dev/v1/biotech/catalyst-brief | price=$0.080 USDC (80000 atomic) | sample_params={"target":"eli lilly","drug":"tirzepatide"}

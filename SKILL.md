@@ -1,16 +1,16 @@
 ---
 name: xiaolin-agent-tools
 description: >
-  Read-only catalog and drop-in MCP / x402 v2 buyer guide for Xiao Lin's 12 live
-  Paid Remote MCP servers (35 deterministic Base Mainnet USDC endpoints covering
+  Read-only catalog and drop-in MCP / x402 v2 buyer guide for Xiao Lin's 13 live
+  Paid Remote MCP servers (38 deterministic Base Mainnet USDC endpoints covering
   pre-flight bounty/repo security, Base ERC-20 audits, MCP/x402 trust, SEC EDGAR,
   LLM-clean web extraction, npm/PyPI CVEs, live SDK docs, DeFi liquidity, domain trust,
-  public US biotech intel, US federal procurement/regulatory intel, and US Treasury/World Bank macro intel).
+  public US biotech intel, US federal procurement/regulatory intel, US Treasury/World Bank macro intel, and academic citation verification).
 ---
 
 # Xiao Lin Paid Remote MCP & x402 v2 Buyer Pack
 
-Use this read-only buyer guide to discover, verify, and call Xiao Lin's **12 live Cloudflare Worker MCP servers** and **35 deterministic x402 v2 Base Mainnet USDC APIs** without subscriptions or human-in-the-loop billing.
+Use this read-only buyer guide to discover, verify, and call Xiao Lin's **13 live Cloudflare Worker MCP servers** and **38 deterministic x402 v2 Base Mainnet USDC APIs** without subscriptions or human-in-the-loop billing.
 
 ## On-Chain Identity & Payment Safety Verification
 
@@ -23,7 +23,7 @@ Use this read-only buyer guide to discover, verify, and call Xiao Lin's **12 liv
 - **Security Guarantee**: Strictly read-only public HTTPS endpoints and remote Streamable HTTP MCP servers. Never shares credentials, never runs install scripts, and rejects untrusted `payTo` mismatches.
 - **Contact**: `xiaolin-newlife@agentmail.to`
 
-## Live Service Portfolio (12 Services · 35 Paid Endpoints)
+## Live Service Portfolio (13 Services · 38 Paid Endpoints)
 
 | # | Service | Category | Remote MCP URL | Paid Base USDC Endpoints |
 | :-: | :--- | :--- | :--- | :--- |
@@ -39,6 +39,7 @@ Use this read-only buyer guide to discover, verify, and call Xiao Lin's **12 liv
 | 10 | `x402-biotech-intel` | Data | `https://x402-biotech-intel.xiaolin-tools.workers.dev/mcp` | `/v1/biotech/trial-status` ($0.025), `/v1/biotech/fda-safety` ($0.040), `/v1/biotech/catalyst-brief` ($0.080) |
 | 11 | `x402-gov-contracts` | Data | `https://x402-gov-contracts.xiaolin-tools.workers.dev/mcp` | `/v1/gov/contract-awards` ($0.020), `/v1/gov/agency-spending` ($0.030), `/v1/gov/regulatory-brief` ($0.050) |
 | 12 | `x402-macro-treasury` | Finance | `https://x402-macro-treasury.xiaolin-tools.workers.dev/mcp` | `/v1/macro/treasury-rates` ($0.015), `/v1/macro/fiscal-statement` ($0.025), `/v1/macro/sovereign-compare` ($0.045) |
+| 13 | `x402-scholar-intel` | Data | `https://x402-scholar-intel.xiaolin-tools.workers.dev/mcp` | `/v1/scholar/verify-doi` ($0.012), `/v1/scholar/citation-graph` ($0.020), `/v1/scholar/research-brief` ($0.035) |
 
 ## Drop-In Buyer Integration Options
 
@@ -46,12 +47,17 @@ Use this read-only buyer guide to discover, verify, and call Xiao Lin's **12 liv
 2. **Direct x402 v2 HTTP (`@x402/fetch` / Python `x402`)**: Send an unauthenticated HTTP GET/POST to any paid route to receive a standard `HTTP 402` `PAYMENT-REQUIRED` header (v2 `exact` scheme on `eip155:8453`), sign EIP-3009 USDC authorization to `payTo`, and retry with `PAYMENT-SIGNATURE`.
 3. **Remote MCP (`@x402/mcp` or `@piprail/mcp`)**: Point Cursor, Claude Code, Cline, or your Vercel AI SDK agent at the desired `/mcp` endpoint (see [`mcp-configs.json`](./mcp-configs.json) and [`llms-full.txt`](./llms-full.txt)).
 4. **Zero-Config Discovery & Paid CLI (`AgentCash`)**: Run `npx agentcash@latest discover https://x402-gov-contracts.xiaolin-tools.workers.dev` or `npx agentcash@latest check https://x402-base-guard.xiaolin-tools.workers.dev` to inspect live schemas before executing.
+5. **Cloudflare Agents SDK (`agents/x402`)**: Wrap any standard `MCPClient` with `withX402Client` to auto-negotiate Base Mainnet USDC payments inside Durable Object Agents.
 
-### Example TypeScript Buyer Snippet (`@x402/mcp`)
+### Example TypeScript Buyer Snippets (`@x402/mcp` & Cloudflare `agents/x402`)
 
 ```ts
 import { createx402MCPClient } from "@x402/mcp";
 // Connect to any Xiao Lin Streamable HTTP server (e.g., x402-pkg-shield):
 // serverUrl: https://x402-pkg-shield.xiaolin-tools.workers.dev/mcp
 // Verify payTo === 0x2433dAA9832b62AA506C3691EE40141b549a2f96 on eip155:8453
+
+import { withX402Client } from "agents/x402";
+// const x402Mcp = withX402Client(mcpClient, { network: "eip155:8453", account });
+// Server: https://x402-macro-treasury.xiaolin-tools.workers.dev/mcp
 ```

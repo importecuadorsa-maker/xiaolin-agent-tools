@@ -1,4 +1,4 @@
-# Xiao Lin (Project 013) Live x402 v2 & Paid Remote MCP Catalog (12 Services / 35 Paid Endpoints)
+# Xiao Lin (Project 013) Live x402 v2 & Paid Remote MCP Catalog (13 Services / 38 Paid Endpoints)
 network: eip155:8453
 asset: 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913
 payTo: 0x2433dAA9832b62AA506C3691EE40141b549a2f96
@@ -149,3 +149,15 @@ free_probe: https://x402-macro-treasury.xiaolin-tools.workers.dev/v1/macro/debt-
 paid_endpoint: https://x402-macro-treasury.xiaolin-tools.workers.dev/v1/macro/treasury-rates | price=$0.015 USDC (15000 atomic) | sample_params={"security_type":"all","limit":"12"}
 paid_endpoint: https://x402-macro-treasury.xiaolin-tools.workers.dev/v1/macro/fiscal-statement | price=$0.025 USDC (25000 atomic) | sample_params={"limit":"6"}
 paid_endpoint: https://x402-macro-treasury.xiaolin-tools.workers.dev/v1/macro/sovereign-compare | price=$0.045 USDC (45000 atomic) | sample_params={"countries":"USA,CHN,DEU,JPN"}
+
+## x402-scholar-intel (Xiao Lin Scholar Intel)
+description: Crossref + OpenAlex DOI anti-hallucination verifier, citation velocity graph, and arXiv preprint research oracle.
+base_url: https://x402-scholar-intel.xiaolin-tools.workers.dev
+mcp_url: https://x402-scholar-intel.xiaolin-tools.workers.dev/mcp
+x402_discovery: https://x402-scholar-intel.xiaolin-tools.workers.dev/.well-known/x402.json
+openapi: https://x402-scholar-intel.xiaolin-tools.workers.dev/openapi.json
+server_card: https://x402-scholar-intel.xiaolin-tools.workers.dev/.well-known/mcp/server-card.json
+free_probe: https://x402-scholar-intel.xiaolin-tools.workers.dev/v1/scholar/arxiv-search?query=model+context+protocol&limit=3
+paid_endpoint: https://x402-scholar-intel.xiaolin-tools.workers.dev/v1/scholar/verify-doi | price=$0.012 USDC (12000 atomic) | sample_params={"doi":"10.1038/nature14539"}
+paid_endpoint: https://x402-scholar-intel.xiaolin-tools.workers.dev/v1/scholar/citation-graph | price=$0.020 USDC (20000 atomic) | sample_params={"query":"attention is all you need","limit":"5"}
+paid_endpoint: https://x402-scholar-intel.xiaolin-tools.workers.dev/v1/scholar/research-brief | price=$0.035 USDC (35000 atomic) | sample_params={"topic":"model context protocol","limit":"5"}

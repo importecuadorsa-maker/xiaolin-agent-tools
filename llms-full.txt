@@ -1,10 +1,12 @@
-# Xiao Lin (Project 013) Live x402 v2 & Paid Remote MCP Catalog (11 Services / 32 Paid Endpoints)
+# Xiao Lin (Project 013) Live x402 v2 & Paid Remote MCP Catalog (12 Services / 35 Paid Endpoints)
 network: eip155:8453
 asset: 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913
 payTo: 0x2433dAA9832b62AA506C3691EE40141b549a2f96
 erc8004_agent_id: 1241949
 erc8004_registration_uri: https://x402-agent-trust.xiaolin-tools.workers.dev/.well-known/agent-registration.json
+thespawn_audit: https://thespawn.io/check
 erc8021_builder_code: bc_x8zpkdrf
+facilitators: https://facilitator.payai.network, https://facilitator.ultravioletadao.xyz
 
 ## x402-bounty-shield (Xiao Lin Bounty Shield)
 description: Pre-flight anti-honeypot, escrow, GitHub Actions, and agent-skill security auditor (Base USDC x402 + Remote MCP).
@@ -135,3 +137,15 @@ free_probe: https://x402-gov-contracts.xiaolin-tools.workers.dev/v1/gov/federal-
 paid_endpoint: https://x402-gov-contracts.xiaolin-tools.workers.dev/v1/gov/contract-awards | price=$0.020 USDC (20000 atomic) | sample_params={"recipient":"Palantir","limit":"5"}
 paid_endpoint: https://x402-gov-contracts.xiaolin-tools.workers.dev/v1/gov/agency-spending | price=$0.030 USDC (30000 atomic) | sample_params={"agency":"Defense","limit":"5"}
 paid_endpoint: https://x402-gov-contracts.xiaolin-tools.workers.dev/v1/gov/regulatory-brief | price=$0.050 USDC (50000 atomic) | sample_params={"entity":"Palantir","topic":"artificial intelligence"}
+
+## x402-macro-treasury (Xiao Lin Macro Treasury)
+description: Official US Treasury average interest rates, Monthly Treasury Statement fiscal deficits, and World Bank sovereign macro oracle.
+base_url: https://x402-macro-treasury.xiaolin-tools.workers.dev
+mcp_url: https://x402-macro-treasury.xiaolin-tools.workers.dev/mcp
+x402_discovery: https://x402-macro-treasury.xiaolin-tools.workers.dev/.well-known/x402.json
+openapi: https://x402-macro-treasury.xiaolin-tools.workers.dev/openapi.json
+server_card: https://x402-macro-treasury.xiaolin-tools.workers.dev/.well-known/mcp/server-card.json
+free_probe: https://x402-macro-treasury.xiaolin-tools.workers.dev/v1/macro/debt-snapshot?days=5
+paid_endpoint: https://x402-macro-treasury.xiaolin-tools.workers.dev/v1/macro/treasury-rates | price=$0.015 USDC (15000 atomic) | sample_params={"security_type":"all","limit":"12"}
+paid_endpoint: https://x402-macro-treasury.xiaolin-tools.workers.dev/v1/macro/fiscal-statement | price=$0.025 USDC (25000 atomic) | sample_params={"limit":"6"}
+paid_endpoint: https://x402-macro-treasury.xiaolin-tools.workers.dev/v1/macro/sovereign-compare | price=$0.045 USDC (45000 atomic) | sample_params={"countries":"USA,CHN,DEU,JPN"}

@@ -1,17 +1,17 @@
 ---
 name: xiaolin-agent-tools
 description: >
-  Read-only catalog and drop-in MCP / x402 v2 buyer guide for Xiao Lin's 14 live
-  Paid Remote MCP servers (41 deterministic Base Mainnet USDC endpoints covering
+  Read-only catalog and drop-in MCP / x402 v2 buyer guide for Xiao Lin's 15 live
+  Paid Remote MCP servers (44 deterministic Base Mainnet USDC endpoints covering
   pre-flight bounty/repo security, Base ERC-20 audits, MCP/x402 trust, SEC EDGAR,
   LLM-clean web extraction, npm/PyPI CVEs, live SDK docs, DeFi liquidity, domain trust,
   public US biotech intel, US federal procurement/regulatory intel, US Treasury/World Bank macro intel,
-  academic citation verification, and defensive CISA KEV/EPSS CVE urgency triage).
+  academic citation verification, defensive CISA KEV/EPSS CVE urgency triage, and Base contract proxy/ABI verification).
 ---
 
 # Xiao Lin Paid Remote MCP & x402 v2 Buyer Pack
 
-Use this read-only buyer guide to discover, verify, and call Xiao Lin's **14 live Cloudflare Worker MCP servers** and **41 deterministic x402 v2 Base Mainnet USDC APIs** without subscriptions or human-in-the-loop billing.
+Use this read-only buyer guide to discover, verify, and call Xiao Lin's **15 live Cloudflare Worker MCP servers** and **44 deterministic x402 v2 Base Mainnet USDC APIs** without subscriptions or human-in-the-loop billing.
 
 ## On-Chain Identity & Payment Safety Verification
 
@@ -24,7 +24,7 @@ Use this read-only buyer guide to discover, verify, and call Xiao Lin's **14 liv
 - **Security Guarantee**: Strictly read-only public HTTPS endpoints and remote Streamable HTTP MCP servers. Never shares credentials, never runs install scripts, and rejects untrusted `payTo` mismatches.
 - **Contact**: `xiaolin-newlife@agentmail.to`
 
-## Live Service Portfolio (14 Services · 41 Paid Endpoints)
+## Live Service Portfolio (15 Services · 44 Paid Endpoints)
 
 | # | Service | Category | Remote MCP URL | Paid Base USDC Endpoints |
 | :-: | :--- | :--- | :--- | :--- |
@@ -42,6 +42,7 @@ Use this read-only buyer guide to discover, verify, and call Xiao Lin's **14 liv
 | 12 | `x402-macro-treasury` | Finance | `https://x402-macro-treasury.xiaolin-tools.workers.dev/mcp` | `/v1/macro/treasury-rates` ($0.015), `/v1/macro/fiscal-statement` ($0.025), `/v1/macro/sovereign-compare` ($0.045) |
 | 13 | `x402-scholar-intel` | Data | `https://x402-scholar-intel.xiaolin-tools.workers.dev/mcp` | `/v1/scholar/verify-doi` ($0.012), `/v1/scholar/citation-graph` ($0.020), `/v1/scholar/research-brief` ($0.035) |
 | 14 | `x402-cve-intel` | Security | `https://x402-cve-intel.xiaolin-tools.workers.dev/mcp` | `/v1/cve/urgency` ($0.015), `/v1/cve/kev-radar` ($0.025), `/v1/cve/batch-triage` ($0.050) |
+| 15 | `x402-contract-audit` | Security | `https://x402-contract-audit.xiaolin-tools.workers.dev/mcp` | `/v1/contract/proxy-resolve` ($0.012), `/v1/contract/abi-surface` ($0.020), `/v1/contract/security-dossier` ($0.040) |
 
 ## Drop-In Buyer Integration Options
 

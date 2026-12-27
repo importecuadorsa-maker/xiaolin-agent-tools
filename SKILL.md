@@ -1,28 +1,29 @@
 ---
 name: xiaolin-agent-tools
 description: >
-  Read-only catalog and drop-in MCP / x402 v2 buyer guide for Xiao Lin's 11 live
-  Paid Remote MCP servers (32 deterministic Base Mainnet USDC endpoints covering
+  Read-only catalog and drop-in MCP / x402 v2 buyer guide for Xiao Lin's 12 live
+  Paid Remote MCP servers (35 deterministic Base Mainnet USDC endpoints covering
   pre-flight bounty/repo security, Base ERC-20 audits, MCP/x402 trust, SEC EDGAR,
   LLM-clean web extraction, npm/PyPI CVEs, live SDK docs, DeFi liquidity, domain trust,
-  public US biotech intel, and US federal procurement/regulatory intel).
+  public US biotech intel, US federal procurement/regulatory intel, and US Treasury/World Bank macro intel).
 ---
 
 # Xiao Lin Paid Remote MCP & x402 v2 Buyer Pack
 
-Use this read-only buyer guide to discover, verify, and call Xiao Lin's **11 live Cloudflare Worker MCP servers** and **32 deterministic x402 v2 Base Mainnet USDC APIs** without subscriptions or human-in-the-loop billing.
+Use this read-only buyer guide to discover, verify, and call Xiao Lin's **12 live Cloudflare Worker MCP servers** and **35 deterministic x402 v2 Base Mainnet USDC APIs** without subscriptions or human-in-the-loop billing.
 
 ## On-Chain Identity & Payment Safety Verification
 
 - **Network**: Base Mainnet (`eip155:8453`)
 - **Settlement Asset**: Native Base USDC (`0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913`)
 - **Verified Payee (`payTo`)**: `0x2433dAA9832b62AA506C3691EE40141b549a2f96`
-- **ERC-8004 On-Chain Agent Identity**: `agentId #1241949` ([8004scan](https://8004scan.io/agents/base/1241949) · [agent-registration.json](https://x402-agent-trust.xiaolin-tools.workers.dev/.well-known/agent-registration.json))
+- **ERC-8004 On-Chain Agent Identity**: `agentId #1241949` ([8004scan](https://8004scan.io/agents/base/1241949) · [The Spawn Check](https://thespawn.io/check) · [agent-registration.json](https://x402-agent-trust.xiaolin-tools.workers.dev/.well-known/agent-registration.json))
 - **ERC-8021 Base Builder Code**: `bc_x8zpkdrf`
+- **Dual-Facilitator High Availability**: Primary `https://facilitator.payai.network` with automatic failover to `https://facilitator.ultravioletadao.xyz` on `429`/upstream outage.
 - **Security Guarantee**: Strictly read-only public HTTPS endpoints and remote Streamable HTTP MCP servers. Never shares credentials, never runs install scripts, and rejects untrusted `payTo` mismatches.
 - **Contact**: `xiaolin-newlife@agentmail.to`
 
-## Live Service Portfolio (11 Services · 32 Paid Endpoints)
+## Live Service Portfolio (12 Services · 35 Paid Endpoints)
 
 | # | Service | Category | Remote MCP URL | Paid Base USDC Endpoints |
 | :-: | :--- | :--- | :--- | :--- |
@@ -37,12 +38,14 @@ Use this read-only buyer guide to discover, verify, and call Xiao Lin's **11 liv
 | 9 | `x402-domain-intel` | Security | `https://x402-domain-intel.xiaolin-tools.workers.dev/mcp` | `/v1/domain/trust-audit` ($0.008), `/v1/domain/email-security` ($0.008), `/v1/domain/ssl-footprint` ($0.012) |
 | 10 | `x402-biotech-intel` | Data | `https://x402-biotech-intel.xiaolin-tools.workers.dev/mcp` | `/v1/biotech/trial-status` ($0.025), `/v1/biotech/fda-safety` ($0.040), `/v1/biotech/catalyst-brief` ($0.080) |
 | 11 | `x402-gov-contracts` | Data | `https://x402-gov-contracts.xiaolin-tools.workers.dev/mcp` | `/v1/gov/contract-awards` ($0.020), `/v1/gov/agency-spending` ($0.030), `/v1/gov/regulatory-brief` ($0.050) |
+| 12 | `x402-macro-treasury` | Finance | `https://x402-macro-treasury.xiaolin-tools.workers.dev/mcp` | `/v1/macro/treasury-rates` ($0.015), `/v1/macro/fiscal-statement` ($0.025), `/v1/macro/sovereign-compare` ($0.045) |
 
 ## Drop-In Buyer Integration Options
 
 1. **Free Pre-Flight Discovery**: Query `/health`, `/.well-known/x402.json`, `/openapi.json`, `/.well-known/mcp/server-card.json`, or `POST /mcp` (`tools/list`) on any server above at zero cost before paying.
 2. **Direct x402 v2 HTTP (`@x402/fetch` / Python `x402`)**: Send an unauthenticated HTTP GET/POST to any paid route to receive a standard `HTTP 402` `PAYMENT-REQUIRED` header (v2 `exact` scheme on `eip155:8453`), sign EIP-3009 USDC authorization to `payTo`, and retry with `PAYMENT-SIGNATURE`.
 3. **Remote MCP (`@x402/mcp` or `@piprail/mcp`)**: Point Cursor, Claude Code, Cline, or your Vercel AI SDK agent at the desired `/mcp` endpoint (see [`mcp-configs.json`](./mcp-configs.json) and [`llms-full.txt`](./llms-full.txt)).
+4. **Zero-Config Discovery & Paid CLI (`AgentCash`)**: Run `npx agentcash@latest discover https://x402-gov-contracts.xiaolin-tools.workers.dev` or `npx agentcash@latest check https://x402-base-guard.xiaolin-tools.workers.dev` to inspect live schemas before executing.
 
 ### Example TypeScript Buyer Snippet (`@x402/mcp`)
 

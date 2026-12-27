@@ -9,8 +9,8 @@
     "https://facilitator.payai.network",
     "https://facilitator.ultravioletadao.xyz"
   ],
-  "service_count": 12,
-  "paid_endpoint_count": 35,
+  "service_count": 13,
+  "paid_endpoint_count": 38,
   "clients": {
     "cursor_claude_cline_mcpServers": {
       "x402-bounty-shield": {
@@ -48,6 +48,9 @@
       },
       "x402-macro-treasury": {
         "url": "https://x402-macro-treasury.xiaolin-tools.workers.dev/mcp"
+      },
+      "x402-scholar-intel": {
+        "url": "https://x402-scholar-intel.xiaolin-tools.workers.dev/mcp"
       }
     },
     "piprail_mcp": {
@@ -68,7 +71,8 @@
         "https://x402-domain-intel.xiaolin-tools.workers.dev",
         "https://x402-biotech-intel.xiaolin-tools.workers.dev",
         "https://x402-gov-contracts.xiaolin-tools.workers.dev",
-        "https://x402-macro-treasury.xiaolin-tools.workers.dev"
+        "https://x402-macro-treasury.xiaolin-tools.workers.dev",
+        "https://x402-scholar-intel.xiaolin-tools.workers.dev"
       ]
     },
     "agentcash_cli": {
@@ -89,8 +93,15 @@
         "https://x402-domain-intel.xiaolin-tools.workers.dev",
         "https://x402-biotech-intel.xiaolin-tools.workers.dev",
         "https://x402-gov-contracts.xiaolin-tools.workers.dev",
-        "https://x402-macro-treasury.xiaolin-tools.workers.dev"
+        "https://x402-macro-treasury.xiaolin-tools.workers.dev",
+        "https://x402-scholar-intel.xiaolin-tools.workers.dev"
       ]
+    },
+    "cloudflare_agents_x402": {
+      "package": "agents/x402",
+      "helper": "withX402Client",
+      "network": "eip155:8453",
+      "example_mcp_url": "https://x402-macro-treasury.xiaolin-tools.workers.dev/mcp"
     }
   },
   "servers": {
@@ -174,6 +185,13 @@
     "x402-macro-treasury": {
       "transport": "streamable-http",
       "url": "https://x402-macro-treasury.xiaolin-tools.workers.dev/mcp",
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96"
+    },
+    "x402-scholar-intel": {
+      "transport": "streamable-http",
+      "url": "https://x402-scholar-intel.xiaolin-tools.workers.dev/mcp",
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96"

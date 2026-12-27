@@ -1,4 +1,4 @@
-# Xiao Lin (Project 013) Live x402 v2 & Paid Remote MCP Catalog (14 Services / 41 Paid Endpoints)
+# Xiao Lin (Project 013) Live x402 v2 & Paid Remote MCP Catalog (15 Services / 44 Paid Endpoints)
 network: eip155:8453
 asset: 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913
 payTo: 0x2433dAA9832b62AA506C3691EE40141b549a2f96
@@ -173,3 +173,15 @@ free_probe: https://x402-cve-intel.xiaolin-tools.workers.dev/v1/cve/epss-ping?cv
 paid_endpoint: https://x402-cve-intel.xiaolin-tools.workers.dev/v1/cve/urgency | price=$0.015 USDC (15000 atomic) | sample_params={"cve":"CVE-2021-44228"}
 paid_endpoint: https://x402-cve-intel.xiaolin-tools.workers.dev/v1/cve/kev-radar | price=$0.025 USDC (25000 atomic) | sample_params={"vendor":"Microsoft","limit":"5"}
 paid_endpoint: https://x402-cve-intel.xiaolin-tools.workers.dev/v1/cve/batch-triage | price=$0.050 USDC (50000 atomic) | sample_params={"cves":"CVE-2021-44228,CVE-2024-3094,CVE-2023-38545"}
+
+## x402-contract-audit (Xiao Lin Base Contract Audit)
+description: Base Mainnet Blockscout v2 + Sourcify contract source verification, EIP-1967 proxy resolution, and privileged ABI surface oracle.
+base_url: https://x402-contract-audit.xiaolin-tools.workers.dev
+mcp_url: https://x402-contract-audit.xiaolin-tools.workers.dev/mcp
+x402_discovery: https://x402-contract-audit.xiaolin-tools.workers.dev/.well-known/x402.json
+openapi: https://x402-contract-audit.xiaolin-tools.workers.dev/openapi.json
+server_card: https://x402-contract-audit.xiaolin-tools.workers.dev/.well-known/mcp/server-card.json
+free_probe: https://x402-contract-audit.xiaolin-tools.workers.dev/v1/contract/verified-status?address=0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913
+paid_endpoint: https://x402-contract-audit.xiaolin-tools.workers.dev/v1/contract/proxy-resolve | price=$0.012 USDC (12000 atomic) | sample_params={"address":"0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"}
+paid_endpoint: https://x402-contract-audit.xiaolin-tools.workers.dev/v1/contract/abi-surface | price=$0.020 USDC (20000 atomic) | sample_params={"address":"0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"}
+paid_endpoint: https://x402-contract-audit.xiaolin-tools.workers.dev/v1/contract/security-dossier | price=$0.040 USDC (40000 atomic) | sample_params={"address":"0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"}

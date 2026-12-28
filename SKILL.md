@@ -8,6 +8,12 @@ description: >
   public US biotech intel, US federal procurement/regulatory intel, US Treasury/World Bank macro intel,
   academic citation verification, defensive CISA KEV/EPSS CVE urgency triage, Base contract proxy/ABI verification,
   and multi-ecosystem deps.dev/OpenSSF/SPDX OSS compliance).
+version: 1.2.0
+metadata:
+  openclaw:
+    requires:
+      bins:
+        - curl
 ---
 
 # Xiao Lin Paid Remote MCP & x402 v2 Buyer Pack
@@ -53,6 +59,7 @@ Use this read-only buyer guide to discover, verify, and call Xiao Lin's **16 liv
 3. **Remote MCP (`@x402/mcp` or `@piprail/mcp`)**: Point Cursor, Claude Code, Cline, or your Vercel AI SDK agent at the desired `/mcp` endpoint (see [`mcp-configs.json`](./mcp-configs.json) and [`llms-full.txt`](./llms-full.txt)).
 4. **Zero-Config Discovery & Paid CLI (`AgentCash`)**: Run `npx agentcash@latest discover https://x402-gov-contracts.xiaolin-tools.workers.dev` or `npx agentcash@latest check https://x402-base-guard.xiaolin-tools.workers.dev` to inspect live schemas before executing.
 5. **Cloudflare Agents SDK (`agents/x402`)**: Wrap any standard `MCPClient` with `withX402Client` to auto-negotiate Base Mainnet USDC payments inside Durable Object Agents.
+6. **Zero-Install Web Micro-App & OpenClaw / ClawHub Skill**: Try 6 free pre-flight security & multi-chain radars in your browser at `https://xiaolin-security-radar.xiaolin-tools.workers.dev` or install the OpenClaw skill from `https://github.com/importecuadorsa-maker/xiaolin-security-radar-skill`.
 
 ### Example TypeScript Buyer Snippets (`@x402/mcp` & Cloudflare `agents/x402`)
 

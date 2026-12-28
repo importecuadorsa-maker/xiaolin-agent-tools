@@ -9,8 +9,8 @@
     "https://facilitator.payai.network",
     "https://facilitator.ultravioletadao.xyz"
   ],
-  "service_count": 15,
-  "paid_endpoint_count": 44,
+  "service_count": 16,
+  "paid_endpoint_count": 47,
   "clients": {
     "cursor_claude_cline_mcpServers": {
       "x402-bounty-shield": {
@@ -57,6 +57,9 @@
       },
       "x402-contract-audit": {
         "url": "https://x402-contract-audit.xiaolin-tools.workers.dev/mcp"
+      },
+      "x402-oss-audit": {
+        "url": "https://x402-oss-audit.xiaolin-tools.workers.dev/mcp"
       }
     },
     "piprail_mcp": {
@@ -80,7 +83,8 @@
         "https://x402-macro-treasury.xiaolin-tools.workers.dev",
         "https://x402-scholar-intel.xiaolin-tools.workers.dev",
         "https://x402-cve-intel.xiaolin-tools.workers.dev",
-        "https://x402-contract-audit.xiaolin-tools.workers.dev"
+        "https://x402-contract-audit.xiaolin-tools.workers.dev",
+        "https://x402-oss-audit.xiaolin-tools.workers.dev"
       ]
     },
     "agentcash_cli": {
@@ -104,7 +108,8 @@
         "https://x402-macro-treasury.xiaolin-tools.workers.dev",
         "https://x402-scholar-intel.xiaolin-tools.workers.dev",
         "https://x402-cve-intel.xiaolin-tools.workers.dev",
-        "https://x402-contract-audit.xiaolin-tools.workers.dev"
+        "https://x402-contract-audit.xiaolin-tools.workers.dev",
+        "https://x402-oss-audit.xiaolin-tools.workers.dev"
       ]
     },
     "cloudflare_agents_x402": {
@@ -216,6 +221,13 @@
     "x402-contract-audit": {
       "transport": "streamable-http",
       "url": "https://x402-contract-audit.xiaolin-tools.workers.dev/mcp",
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96"
+    },
+    "x402-oss-audit": {
+      "transport": "streamable-http",
+      "url": "https://x402-oss-audit.xiaolin-tools.workers.dev/mcp",
       "network": "eip155:8453",
       "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
       "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96"

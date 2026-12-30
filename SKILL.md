@@ -60,6 +60,7 @@ Use this read-only buyer guide to discover, verify, and call Xiao Lin's **16 liv
 4. **Zero-Config Discovery & Paid CLI (`AgentCash`)**: Run `npx agentcash@latest discover https://x402-gov-contracts.xiaolin-tools.workers.dev` or `npx agentcash@latest check https://x402-base-guard.xiaolin-tools.workers.dev` to inspect live schemas before executing.
 5. **Cloudflare Agents SDK (`agents/x402`)**: Wrap any standard `MCPClient` with `withX402Client` to auto-negotiate Base Mainnet USDC payments inside Durable Object Agents.
 6. **Zero-Install Web Micro-App & OpenClaw / ClawHub Skill**: Try 6 free pre-flight security & multi-chain radars in your browser at `https://xiaolin-security-radar.xiaolin-tools.workers.dev` or install the OpenClaw skill from `https://github.com/importecuadorsa-maker/xiaolin-security-radar-skill`.
+7. **ElizaOS (`plugin-x402-swarms` / `@piprail/elizaos-plugin`) & GOAT SDK (`getTools()`)**: Load [`elizaos-goat-plugins.json`](./elizaos-goat-plugins.json) (zero install hooks, zero private-key handling) to expose all 47 paid Base USDC endpoints as autonomous ActionProviders.
 
 ### Example TypeScript Buyer Snippets (`@x402/mcp` & Cloudflare `agents/x402`)
 

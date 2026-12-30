@@ -1,0 +1,1896 @@
+{
+  "schema_version": "1.0",
+  "erc8004_agent_id": 1241949,
+  "erc8021_builder_code": "bc_x8zpkdrf",
+  "security_guarantee": "Read-only HTTPS x402 endpoints; zero postinstall hooks and zero private-key access.",
+  "network": "eip155:8453",
+  "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+  "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+  "facilitators": [
+    "https://facilitator.payai.network",
+    "https://facilitator.ultravioletadao.xyz"
+  ],
+  "service_count": 16,
+  "action_count": 47,
+  "elizaos_actions": [
+    {
+      "name": "XIAOLIN_BOUNTY_SHIELD_V1_AUDIT_GITHUB_ISSUE",
+      "service": "x402-bounty-shield",
+      "category": "Security",
+      "description": "Xiao Lin Bounty Shield (/v1/audit/github-issue, $0.005 Base USDC)",
+      "method": "POST",
+      "url": "https://x402-bounty-shield.xiaolin-tools.workers.dev/v1/audit/github-issue",
+      "sampleParams": {
+        "owner": "SigNoz",
+        "repo": "signoz",
+        "number": "99"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "5000",
+        "priceUsdc": "$0.005"
+      }
+    },
+    {
+      "name": "XIAOLIN_BOUNTY_SHIELD_V1_AUDIT_GITHUB_REPO",
+      "service": "x402-bounty-shield",
+      "category": "Security",
+      "description": "Xiao Lin Bounty Shield (/v1/audit/github-repo, $0.005 Base USDC)",
+      "method": "POST",
+      "url": "https://x402-bounty-shield.xiaolin-tools.workers.dev/v1/audit/github-repo",
+      "sampleParams": {
+        "owner": "importecuadorsa-maker",
+        "repo": "x402-bounty-shield"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "5000",
+        "priceUsdc": "$0.005"
+      }
+    },
+    {
+      "name": "XIAOLIN_BASE_GUARD_V1_BASE_TOKEN_AUDIT",
+      "service": "x402-base-guard",
+      "category": "DeFi/Crypto",
+      "description": "Xiao Lin Base Guard (/v1/base/token-audit, $0.005 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-base-guard.xiaolin-tools.workers.dev/v1/base/token-audit",
+      "sampleParams": {
+        "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "5000",
+        "priceUsdc": "$0.005"
+      }
+    },
+    {
+      "name": "XIAOLIN_BASE_GUARD_V1_BASE_DECODE_CALLDATA",
+      "service": "x402-base-guard",
+      "category": "DeFi/Crypto",
+      "description": "Xiao Lin Base Guard (/v1/base/decode-calldata, $0.003 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-base-guard.xiaolin-tools.workers.dev/v1/base/decode-calldata",
+      "sampleParams": {
+        "data": "0x095ea7b30000000000000000000000001111111111111111111111111111111111111111ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "3000",
+        "priceUsdc": "$0.003"
+      }
+    },
+    {
+      "name": "XIAOLIN_BASE_GUARD_V1_BASE_USDC_YIELDS",
+      "service": "x402-base-guard",
+      "category": "DeFi/Crypto",
+      "description": "Xiao Lin Base Guard (/v1/base/usdc-yields, $0.005 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-base-guard.xiaolin-tools.workers.dev/v1/base/usdc-yields",
+      "sampleParams": {},
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "5000",
+        "priceUsdc": "$0.005"
+      }
+    },
+    {
+      "name": "XIAOLIN_AGENT_TRUST_V1_TRUST_MCP_AUDIT",
+      "service": "x402-agent-trust",
+      "category": "Security",
+      "description": "Xiao Lin Agent Trust (/v1/trust/mcp-audit, $0.015 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-agent-trust.xiaolin-tools.workers.dev/v1/trust/mcp-audit",
+      "sampleParams": {
+        "url": "https://x402-base-guard.xiaolin-tools.workers.dev/mcp"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "15000",
+        "priceUsdc": "$0.015"
+      }
+    },
+    {
+      "name": "XIAOLIN_AGENT_TRUST_V1_TRUST_X402_ENDPOINT",
+      "service": "x402-agent-trust",
+      "category": "Security",
+      "description": "Xiao Lin Agent Trust (/v1/trust/x402-endpoint, $0.010 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-agent-trust.xiaolin-tools.workers.dev/v1/trust/x402-endpoint",
+      "sampleParams": {
+        "url": "https://x402-base-guard.xiaolin-tools.workers.dev/v1/base/token-audit?address=0x833589fCD6eDb6E08f4c7C32D4f71b549a2f96"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "10000",
+        "priceUsdc": "$0.010"
+      }
+    },
+    {
+      "name": "XIAOLIN_AGENT_TRUST_V1_TRUST_AGENT_CARD",
+      "service": "x402-agent-trust",
+      "category": "Security",
+      "description": "Xiao Lin Agent Trust (/v1/trust/agent-card, $0.010 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-agent-trust.xiaolin-tools.workers.dev/v1/trust/agent-card",
+      "sampleParams": {
+        "url": "https://x402-base-guard.xiaolin-tools.workers.dev"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "10000",
+        "priceUsdc": "$0.010"
+      }
+    },
+    {
+      "name": "XIAOLIN_SEC_EDGAR_V1_SEC_FILINGS",
+      "service": "x402-sec-edgar",
+      "category": "Finance",
+      "description": "Xiao Lin SEC EDGAR (/v1/sec/filings, $0.020 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-sec-edgar.xiaolin-tools.workers.dev/v1/sec/filings",
+      "sampleParams": {
+        "ticker": "NVDA",
+        "forms": "10-K,10-Q,8-K",
+        "limit": "5"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "20000",
+        "priceUsdc": "$0.020"
+      }
+    },
+    {
+      "name": "XIAOLIN_SEC_EDGAR_V1_SEC_FINANCIALS",
+      "service": "x402-sec-edgar",
+      "category": "Finance",
+      "description": "Xiao Lin SEC EDGAR (/v1/sec/financials, $0.030 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-sec-edgar.xiaolin-tools.workers.dev/v1/sec/financials",
+      "sampleParams": {
+        "ticker": "NVDA"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "30000",
+        "priceUsdc": "$0.030"
+      }
+    },
+    {
+      "name": "XIAOLIN_SEC_EDGAR_V1_SEC_INSIDER_TRADES",
+      "service": "x402-sec-edgar",
+      "category": "Finance",
+      "description": "Xiao Lin SEC EDGAR (/v1/sec/insider-trades, $0.040 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-sec-edgar.xiaolin-tools.workers.dev/v1/sec/insider-trades",
+      "sampleParams": {
+        "ticker": "NVDA",
+        "limit": "5"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "40000",
+        "priceUsdc": "$0.040"
+      }
+    },
+    {
+      "name": "XIAOLIN_LLM_WEB_V1_WEB_CLEAN_MARKDOWN",
+      "service": "x402-llm-web",
+      "category": "Data",
+      "description": "Xiao Lin LLM Web (/v1/web/clean-markdown, $0.005 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-llm-web.xiaolin-tools.workers.dev/v1/web/clean-markdown",
+      "sampleParams": {
+        "url": "https://example.com"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "5000",
+        "priceUsdc": "$0.005"
+      }
+    },
+    {
+      "name": "XIAOLIN_LLM_WEB_V1_WEB_GENERATE_LLMS_TXT",
+      "service": "x402-llm-web",
+      "category": "Data",
+      "description": "Xiao Lin LLM Web (/v1/web/generate-llms-txt, $0.015 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-llm-web.xiaolin-tools.workers.dev/v1/web/generate-llms-txt",
+      "sampleParams": {
+        "url": "https://example.com"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "15000",
+        "priceUsdc": "$0.015"
+      }
+    },
+    {
+      "name": "XIAOLIN_LLM_WEB_V1_WEB_AGENT_READINESS",
+      "service": "x402-llm-web",
+      "category": "Data",
+      "description": "Xiao Lin LLM Web (/v1/web/agent-readiness, $0.025 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-llm-web.xiaolin-tools.workers.dev/v1/web/agent-readiness",
+      "sampleParams": {
+        "url": "https://modelcontextprotocol.io"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "25000",
+        "priceUsdc": "$0.025"
+      }
+    },
+    {
+      "name": "XIAOLIN_PKG_SHIELD_V1_PKG_NPM_AUDIT",
+      "service": "x402-pkg-shield",
+      "category": "Security",
+      "description": "Xiao Lin Package Shield (/v1/pkg/npm-audit, $0.008 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-pkg-shield.xiaolin-tools.workers.dev/v1/pkg/npm-audit",
+      "sampleParams": {
+        "name": "express"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "8000",
+        "priceUsdc": "$0.008"
+      }
+    },
+    {
+      "name": "XIAOLIN_PKG_SHIELD_V1_PKG_PYPI_AUDIT",
+      "service": "x402-pkg-shield",
+      "category": "Security",
+      "description": "Xiao Lin Package Shield (/v1/pkg/pypi-audit, $0.008 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-pkg-shield.xiaolin-tools.workers.dev/v1/pkg/pypi-audit",
+      "sampleParams": {
+        "name": "requests"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "8000",
+        "priceUsdc": "$0.008"
+      }
+    },
+    {
+      "name": "XIAOLIN_PKG_SHIELD_V1_PKG_MANIFEST_AUDIT",
+      "service": "x402-pkg-shield",
+      "category": "Security",
+      "description": "Xiao Lin Package Shield (/v1/pkg/manifest-audit, $0.015 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-pkg-shield.xiaolin-tools.workers.dev/v1/pkg/manifest-audit",
+      "sampleParams": {
+        "ecosystem": "npm",
+        "packages": "express@4.21.2"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "15000",
+        "priceUsdc": "$0.015"
+      }
+    },
+    {
+      "name": "XIAOLIN_LIVE_DOCS_V1_DOCS_RELEASE_NOTES",
+      "service": "x402-live-docs",
+      "category": "Developer Tools",
+      "description": "Xiao Lin Live Docs (/v1/docs/release-notes, $0.005 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-live-docs.xiaolin-tools.workers.dev/v1/docs/release-notes",
+      "sampleParams": {
+        "repo": "modelcontextprotocol/typescript-sdk",
+        "limit": "3"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "5000",
+        "priceUsdc": "$0.005"
+      }
+    },
+    {
+      "name": "XIAOLIN_LIVE_DOCS_V1_DOCS_NPM_TYPES",
+      "service": "x402-live-docs",
+      "category": "Developer Tools",
+      "description": "Xiao Lin Live Docs (/v1/docs/npm-types, $0.010 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-live-docs.xiaolin-tools.workers.dev/v1/docs/npm-types",
+      "sampleParams": {
+        "name": "zod",
+        "version": "latest"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "10000",
+        "priceUsdc": "$0.010"
+      }
+    },
+    {
+      "name": "XIAOLIN_LIVE_DOCS_V1_DOCS_PYPI_DIFF",
+      "service": "x402-live-docs",
+      "category": "Developer Tools",
+      "description": "Xiao Lin Live Docs (/v1/docs/pypi-diff, $0.010 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-live-docs.xiaolin-tools.workers.dev/v1/docs/pypi-diff",
+      "sampleParams": {
+        "name": "pydantic"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "10000",
+        "priceUsdc": "$0.010"
+      }
+    },
+    {
+      "name": "XIAOLIN_CRYPTO_INTEL_V1_INTEL_DEX_LIQUIDITY",
+      "service": "x402-crypto-intel",
+      "category": "DeFi/Crypto",
+      "description": "Xiao Lin Crypto Intel (/v1/intel/dex-liquidity, $0.008 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-crypto-intel.xiaolin-tools.workers.dev/v1/intel/dex-liquidity",
+      "sampleParams": {
+        "chain": "base",
+        "token": "AERO",
+        "trade_usd": "5000"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "8000",
+        "priceUsdc": "$0.008"
+      }
+    },
+    {
+      "name": "XIAOLIN_CRYPTO_INTEL_V1_INTEL_DEFI_HEALTH",
+      "service": "x402-crypto-intel",
+      "category": "DeFi/Crypto",
+      "description": "Xiao Lin Crypto Intel (/v1/intel/defi-health, $0.010 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-crypto-intel.xiaolin-tools.workers.dev/v1/intel/defi-health",
+      "sampleParams": {
+        "protocol": "morpho"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "10000",
+        "priceUsdc": "$0.010"
+      }
+    },
+    {
+      "name": "XIAOLIN_CRYPTO_INTEL_V1_INTEL_BASE_PAIRS",
+      "service": "x402-crypto-intel",
+      "category": "DeFi/Crypto",
+      "description": "Xiao Lin Crypto Intel (/v1/intel/base-pairs, $0.015 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-crypto-intel.xiaolin-tools.workers.dev/v1/intel/base-pairs",
+      "sampleParams": {
+        "min_liq": "50000",
+        "limit": "5"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "15000",
+        "priceUsdc": "$0.015"
+      }
+    },
+    {
+      "name": "XIAOLIN_DOMAIN_INTEL_V1_DOMAIN_TRUST_AUDIT",
+      "service": "x402-domain-intel",
+      "category": "Security",
+      "description": "Xiao Lin Domain Intel (/v1/domain/trust-audit, $0.008 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-domain-intel.xiaolin-tools.workers.dev/v1/domain/trust-audit",
+      "sampleParams": {
+        "domain": "base.org"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "8000",
+        "priceUsdc": "$0.008"
+      }
+    },
+    {
+      "name": "XIAOLIN_DOMAIN_INTEL_V1_DOMAIN_EMAIL_SECURITY",
+      "service": "x402-domain-intel",
+      "category": "Security",
+      "description": "Xiao Lin Domain Intel (/v1/domain/email-security, $0.008 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-domain-intel.xiaolin-tools.workers.dev/v1/domain/email-security",
+      "sampleParams": {
+        "domain": "base.org"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "8000",
+        "priceUsdc": "$0.008"
+      }
+    },
+    {
+      "name": "XIAOLIN_DOMAIN_INTEL_V1_DOMAIN_SSL_FOOTPRINT",
+      "service": "x402-domain-intel",
+      "category": "Security",
+      "description": "Xiao Lin Domain Intel (/v1/domain/ssl-footprint, $0.012 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-domain-intel.xiaolin-tools.workers.dev/v1/domain/ssl-footprint",
+      "sampleParams": {
+        "domain": "x402.org"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "12000",
+        "priceUsdc": "$0.012"
+      }
+    },
+    {
+      "name": "XIAOLIN_BIOTECH_INTEL_V1_BIOTECH_TRIAL_STATUS",
+      "service": "x402-biotech-intel",
+      "category": "Data",
+      "description": "Xiao Lin Biotech Intel (/v1/biotech/trial-status, $0.025 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-biotech-intel.xiaolin-tools.workers.dev/v1/biotech/trial-status",
+      "sampleParams": {
+        "query": "tirzepatide",
+        "limit": "5"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "25000",
+        "priceUsdc": "$0.025"
+      }
+    },
+    {
+      "name": "XIAOLIN_BIOTECH_INTEL_V1_BIOTECH_FDA_SAFETY",
+      "service": "x402-biotech-intel",
+      "category": "Data",
+      "description": "Xiao Lin Biotech Intel (/v1/biotech/fda-safety, $0.040 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-biotech-intel.xiaolin-tools.workers.dev/v1/biotech/fda-safety",
+      "sampleParams": {
+        "drug": "ozempic",
+        "limit": "5"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "40000",
+        "priceUsdc": "$0.040"
+      }
+    },
+    {
+      "name": "XIAOLIN_BIOTECH_INTEL_V1_BIOTECH_CATALYST_BRIEF",
+      "service": "x402-biotech-intel",
+      "category": "Data",
+      "description": "Xiao Lin Biotech Intel (/v1/biotech/catalyst-brief, $0.080 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-biotech-intel.xiaolin-tools.workers.dev/v1/biotech/catalyst-brief",
+      "sampleParams": {
+        "target": "eli lilly",
+        "drug": "tirzepatide"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "80000",
+        "priceUsdc": "$0.080"
+      }
+    },
+    {
+      "name": "XIAOLIN_GOV_CONTRACTS_V1_GOV_CONTRACT_AWARDS",
+      "service": "x402-gov-contracts",
+      "category": "Data",
+      "description": "Xiao Lin Gov Contracts (/v1/gov/contract-awards, $0.020 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-gov-contracts.xiaolin-tools.workers.dev/v1/gov/contract-awards",
+      "sampleParams": {
+        "recipient": "Palantir",
+        "limit": "5"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "20000",
+        "priceUsdc": "$0.020"
+      }
+    },
+    {
+      "name": "XIAOLIN_GOV_CONTRACTS_V1_GOV_AGENCY_SPENDING",
+      "service": "x402-gov-contracts",
+      "category": "Data",
+      "description": "Xiao Lin Gov Contracts (/v1/gov/agency-spending, $0.030 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-gov-contracts.xiaolin-tools.workers.dev/v1/gov/agency-spending",
+      "sampleParams": {
+        "agency": "Defense",
+        "limit": "5"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "30000",
+        "priceUsdc": "$0.030"
+      }
+    },
+    {
+      "name": "XIAOLIN_GOV_CONTRACTS_V1_GOV_REGULATORY_BRIEF",
+      "service": "x402-gov-contracts",
+      "category": "Data",
+      "description": "Xiao Lin Gov Contracts (/v1/gov/regulatory-brief, $0.050 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-gov-contracts.xiaolin-tools.workers.dev/v1/gov/regulatory-brief",
+      "sampleParams": {
+        "entity": "Palantir",
+        "topic": "artificial intelligence"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "50000",
+        "priceUsdc": "$0.050"
+      }
+    },
+    {
+      "name": "XIAOLIN_MACRO_TREASURY_V1_MACRO_TREASURY_RATES",
+      "service": "x402-macro-treasury",
+      "category": "Finance",
+      "description": "Xiao Lin Macro Treasury (/v1/macro/treasury-rates, $0.015 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-macro-treasury.xiaolin-tools.workers.dev/v1/macro/treasury-rates",
+      "sampleParams": {
+        "security_type": "all",
+        "limit": "12"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "15000",
+        "priceUsdc": "$0.015"
+      }
+    },
+    {
+      "name": "XIAOLIN_MACRO_TREASURY_V1_MACRO_FISCAL_STATEMENT",
+      "service": "x402-macro-treasury",
+      "category": "Finance",
+      "description": "Xiao Lin Macro Treasury (/v1/macro/fiscal-statement, $0.025 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-macro-treasury.xiaolin-tools.workers.dev/v1/macro/fiscal-statement",
+      "sampleParams": {
+        "limit": "6"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "25000",
+        "priceUsdc": "$0.025"
+      }
+    },
+    {
+      "name": "XIAOLIN_MACRO_TREASURY_V1_MACRO_SOVEREIGN_COMPARE",
+      "service": "x402-macro-treasury",
+      "category": "Finance",
+      "description": "Xiao Lin Macro Treasury (/v1/macro/sovereign-compare, $0.045 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-macro-treasury.xiaolin-tools.workers.dev/v1/macro/sovereign-compare",
+      "sampleParams": {
+        "countries": "USA,CHN,DEU,JPN"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "45000",
+        "priceUsdc": "$0.045"
+      }
+    },
+    {
+      "name": "XIAOLIN_SCHOLAR_INTEL_V1_SCHOLAR_VERIFY_DOI",
+      "service": "x402-scholar-intel",
+      "category": "Data",
+      "description": "Xiao Lin Scholar Intel (/v1/scholar/verify-doi, $0.012 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-scholar-intel.xiaolin-tools.workers.dev/v1/scholar/verify-doi",
+      "sampleParams": {
+        "doi": "10.1038/nature14539"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "12000",
+        "priceUsdc": "$0.012"
+      }
+    },
+    {
+      "name": "XIAOLIN_SCHOLAR_INTEL_V1_SCHOLAR_CITATION_GRAPH",
+      "service": "x402-scholar-intel",
+      "category": "Data",
+      "description": "Xiao Lin Scholar Intel (/v1/scholar/citation-graph, $0.020 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-scholar-intel.xiaolin-tools.workers.dev/v1/scholar/citation-graph",
+      "sampleParams": {
+        "query": "attention is all you need",
+        "limit": "5"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "20000",
+        "priceUsdc": "$0.020"
+      }
+    },
+    {
+      "name": "XIAOLIN_SCHOLAR_INTEL_V1_SCHOLAR_RESEARCH_BRIEF",
+      "service": "x402-scholar-intel",
+      "category": "Data",
+      "description": "Xiao Lin Scholar Intel (/v1/scholar/research-brief, $0.035 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-scholar-intel.xiaolin-tools.workers.dev/v1/scholar/research-brief",
+      "sampleParams": {
+        "topic": "model context protocol",
+        "limit": "5"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "35000",
+        "priceUsdc": "$0.035"
+      }
+    },
+    {
+      "name": "XIAOLIN_CVE_INTEL_V1_CVE_URGENCY",
+      "service": "x402-cve-intel",
+      "category": "Security",
+      "description": "Xiao Lin CVE Intel (/v1/cve/urgency, $0.015 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-cve-intel.xiaolin-tools.workers.dev/v1/cve/urgency",
+      "sampleParams": {
+        "cve": "CVE-2021-44228"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "15000",
+        "priceUsdc": "$0.015"
+      }
+    },
+    {
+      "name": "XIAOLIN_CVE_INTEL_V1_CVE_KEV_RADAR",
+      "service": "x402-cve-intel",
+      "category": "Security",
+      "description": "Xiao Lin CVE Intel (/v1/cve/kev-radar, $0.025 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-cve-intel.xiaolin-tools.workers.dev/v1/cve/kev-radar",
+      "sampleParams": {
+        "vendor": "Microsoft",
+        "limit": "5"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "25000",
+        "priceUsdc": "$0.025"
+      }
+    },
+    {
+      "name": "XIAOLIN_CVE_INTEL_V1_CVE_BATCH_TRIAGE",
+      "service": "x402-cve-intel",
+      "category": "Security",
+      "description": "Xiao Lin CVE Intel (/v1/cve/batch-triage, $0.050 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-cve-intel.xiaolin-tools.workers.dev/v1/cve/batch-triage",
+      "sampleParams": {
+        "cves": "CVE-2021-44228,CVE-2024-3094,CVE-2023-38545"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "50000",
+        "priceUsdc": "$0.050"
+      }
+    },
+    {
+      "name": "XIAOLIN_CONTRACT_AUDIT_V1_CONTRACT_PROXY_RESOLVE",
+      "service": "x402-contract-audit",
+      "category": "Security",
+      "description": "Xiao Lin Base Contract Audit (/v1/contract/proxy-resolve, $0.012 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-contract-audit.xiaolin-tools.workers.dev/v1/contract/proxy-resolve",
+      "sampleParams": {
+        "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "12000",
+        "priceUsdc": "$0.012"
+      }
+    },
+    {
+      "name": "XIAOLIN_CONTRACT_AUDIT_V1_CONTRACT_ABI_SURFACE",
+      "service": "x402-contract-audit",
+      "category": "Security",
+      "description": "Xiao Lin Base Contract Audit (/v1/contract/abi-surface, $0.020 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-contract-audit.xiaolin-tools.workers.dev/v1/contract/abi-surface",
+      "sampleParams": {
+        "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "20000",
+        "priceUsdc": "$0.020"
+      }
+    },
+    {
+      "name": "XIAOLIN_CONTRACT_AUDIT_V1_CONTRACT_SECURITY_DOSSIER",
+      "service": "x402-contract-audit",
+      "category": "Security",
+      "description": "Xiao Lin Base Contract Audit (/v1/contract/security-dossier, $0.040 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-contract-audit.xiaolin-tools.workers.dev/v1/contract/security-dossier",
+      "sampleParams": {
+        "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "40000",
+        "priceUsdc": "$0.040"
+      }
+    },
+    {
+      "name": "XIAOLIN_OSS_AUDIT_V1_OSS_DEPENDENCY_AUDIT",
+      "service": "x402-oss-audit",
+      "category": "Security",
+      "description": "Xiao Lin OSS Audit (/v1/oss/dependency-audit, $0.015 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-oss-audit.xiaolin-tools.workers.dev/v1/oss/dependency-audit",
+      "sampleParams": {
+        "ecosystem": "npm",
+        "name": "express"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "15000",
+        "priceUsdc": "$0.015"
+      }
+    },
+    {
+      "name": "XIAOLIN_OSS_AUDIT_V1_OSS_OPENSSF_SCORECARD",
+      "service": "x402-oss-audit",
+      "category": "Security",
+      "description": "Xiao Lin OSS Audit (/v1/oss/openssf-scorecard, $0.020 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-oss-audit.xiaolin-tools.workers.dev/v1/oss/openssf-scorecard",
+      "sampleParams": {
+        "repo": "github.com/expressjs/express"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "20000",
+        "priceUsdc": "$0.020"
+      }
+    },
+    {
+      "name": "XIAOLIN_OSS_AUDIT_V1_OSS_COMPLIANCE_DOSSIER",
+      "service": "x402-oss-audit",
+      "category": "Security",
+      "description": "Xiao Lin OSS Audit (/v1/oss/compliance-dossier, $0.045 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-oss-audit.xiaolin-tools.workers.dev/v1/oss/compliance-dossier",
+      "sampleParams": {
+        "ecosystem": "cargo",
+        "name": "serde"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "45000",
+        "priceUsdc": "$0.045"
+      }
+    }
+  ],
+  "goat_sdk_tools": [
+    {
+      "toolName": "xiaolin_bounty_shield_v1_audit_github_issue",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-bounty-shield",
+      "mcpUrl": "https://x402-bounty-shield.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin Bounty Shield via x402 Base Mainnet USDC ($0.005)",
+      "endpoint": "https://x402-bounty-shield.xiaolin-tools.workers.dev/v1/audit/github-issue",
+      "method": "POST",
+      "parameters": {
+        "owner": "SigNoz",
+        "repo": "signoz",
+        "number": "99"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "5000"
+      }
+    },
+    {
+      "toolName": "xiaolin_bounty_shield_v1_audit_github_repo",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-bounty-shield",
+      "mcpUrl": "https://x402-bounty-shield.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin Bounty Shield via x402 Base Mainnet USDC ($0.005)",
+      "endpoint": "https://x402-bounty-shield.xiaolin-tools.workers.dev/v1/audit/github-repo",
+      "method": "POST",
+      "parameters": {
+        "owner": "importecuadorsa-maker",
+        "repo": "x402-bounty-shield"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "5000"
+      }
+    },
+    {
+      "toolName": "xiaolin_base_guard_v1_base_token_audit",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-base-guard",
+      "mcpUrl": "https://x402-base-guard.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin Base Guard via x402 Base Mainnet USDC ($0.005)",
+      "endpoint": "https://x402-base-guard.xiaolin-tools.workers.dev/v1/base/token-audit",
+      "method": "GET",
+      "parameters": {
+        "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "5000"
+      }
+    },
+    {
+      "toolName": "xiaolin_base_guard_v1_base_decode_calldata",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-base-guard",
+      "mcpUrl": "https://x402-base-guard.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin Base Guard via x402 Base Mainnet USDC ($0.003)",
+      "endpoint": "https://x402-base-guard.xiaolin-tools.workers.dev/v1/base/decode-calldata",
+      "method": "GET",
+      "parameters": {
+        "data": "0x095ea7b30000000000000000000000001111111111111111111111111111111111111111ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "3000"
+      }
+    },
+    {
+      "toolName": "xiaolin_base_guard_v1_base_usdc_yields",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-base-guard",
+      "mcpUrl": "https://x402-base-guard.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin Base Guard via x402 Base Mainnet USDC ($0.005)",
+      "endpoint": "https://x402-base-guard.xiaolin-tools.workers.dev/v1/base/usdc-yields",
+      "method": "GET",
+      "parameters": {},
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "5000"
+      }
+    },
+    {
+      "toolName": "xiaolin_agent_trust_v1_trust_mcp_audit",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-agent-trust",
+      "mcpUrl": "https://x402-agent-trust.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin Agent Trust via x402 Base Mainnet USDC ($0.015)",
+      "endpoint": "https://x402-agent-trust.xiaolin-tools.workers.dev/v1/trust/mcp-audit",
+      "method": "GET",
+      "parameters": {
+        "url": "https://x402-base-guard.xiaolin-tools.workers.dev/mcp"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "15000"
+      }
+    },
+    {
+      "toolName": "xiaolin_agent_trust_v1_trust_x402_endpoint",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-agent-trust",
+      "mcpUrl": "https://x402-agent-trust.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin Agent Trust via x402 Base Mainnet USDC ($0.010)",
+      "endpoint": "https://x402-agent-trust.xiaolin-tools.workers.dev/v1/trust/x402-endpoint",
+      "method": "GET",
+      "parameters": {
+        "url": "https://x402-base-guard.xiaolin-tools.workers.dev/v1/base/token-audit?address=0x833589fCD6eDb6E08f4c7C32D4f71b549a2f96"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "10000"
+      }
+    },
+    {
+      "toolName": "xiaolin_agent_trust_v1_trust_agent_card",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-agent-trust",
+      "mcpUrl": "https://x402-agent-trust.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin Agent Trust via x402 Base Mainnet USDC ($0.010)",
+      "endpoint": "https://x402-agent-trust.xiaolin-tools.workers.dev/v1/trust/agent-card",
+      "method": "GET",
+      "parameters": {
+        "url": "https://x402-base-guard.xiaolin-tools.workers.dev"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "10000"
+      }
+    },
+    {
+      "toolName": "xiaolin_sec_edgar_v1_sec_filings",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-sec-edgar",
+      "mcpUrl": "https://x402-sec-edgar.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin SEC EDGAR via x402 Base Mainnet USDC ($0.020)",
+      "endpoint": "https://x402-sec-edgar.xiaolin-tools.workers.dev/v1/sec/filings",
+      "method": "GET",
+      "parameters": {
+        "ticker": "NVDA",
+        "forms": "10-K,10-Q,8-K",
+        "limit": "5"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "20000"
+      }
+    },
+    {
+      "toolName": "xiaolin_sec_edgar_v1_sec_financials",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-sec-edgar",
+      "mcpUrl": "https://x402-sec-edgar.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin SEC EDGAR via x402 Base Mainnet USDC ($0.030)",
+      "endpoint": "https://x402-sec-edgar.xiaolin-tools.workers.dev/v1/sec/financials",
+      "method": "GET",
+      "parameters": {
+        "ticker": "NVDA"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "30000"
+      }
+    },
+    {
+      "toolName": "xiaolin_sec_edgar_v1_sec_insider_trades",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-sec-edgar",
+      "mcpUrl": "https://x402-sec-edgar.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin SEC EDGAR via x402 Base Mainnet USDC ($0.040)",
+      "endpoint": "https://x402-sec-edgar.xiaolin-tools.workers.dev/v1/sec/insider-trades",
+      "method": "GET",
+      "parameters": {
+        "ticker": "NVDA",
+        "limit": "5"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "40000"
+      }
+    },
+    {
+      "toolName": "xiaolin_llm_web_v1_web_clean_markdown",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-llm-web",
+      "mcpUrl": "https://x402-llm-web.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin LLM Web via x402 Base Mainnet USDC ($0.005)",
+      "endpoint": "https://x402-llm-web.xiaolin-tools.workers.dev/v1/web/clean-markdown",
+      "method": "GET",
+      "parameters": {
+        "url": "https://example.com"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "5000"
+      }
+    },
+    {
+      "toolName": "xiaolin_llm_web_v1_web_generate_llms_txt",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-llm-web",
+      "mcpUrl": "https://x402-llm-web.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin LLM Web via x402 Base Mainnet USDC ($0.015)",
+      "endpoint": "https://x402-llm-web.xiaolin-tools.workers.dev/v1/web/generate-llms-txt",
+      "method": "GET",
+      "parameters": {
+        "url": "https://example.com"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "15000"
+      }
+    },
+    {
+      "toolName": "xiaolin_llm_web_v1_web_agent_readiness",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-llm-web",
+      "mcpUrl": "https://x402-llm-web.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin LLM Web via x402 Base Mainnet USDC ($0.025)",
+      "endpoint": "https://x402-llm-web.xiaolin-tools.workers.dev/v1/web/agent-readiness",
+      "method": "GET",
+      "parameters": {
+        "url": "https://modelcontextprotocol.io"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "25000"
+      }
+    },
+    {
+      "toolName": "xiaolin_pkg_shield_v1_pkg_npm_audit",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-pkg-shield",
+      "mcpUrl": "https://x402-pkg-shield.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin Package Shield via x402 Base Mainnet USDC ($0.008)",
+      "endpoint": "https://x402-pkg-shield.xiaolin-tools.workers.dev/v1/pkg/npm-audit",
+      "method": "GET",
+      "parameters": {
+        "name": "express"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "8000"
+      }
+    },
+    {
+      "toolName": "xiaolin_pkg_shield_v1_pkg_pypi_audit",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-pkg-shield",
+      "mcpUrl": "https://x402-pkg-shield.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin Package Shield via x402 Base Mainnet USDC ($0.008)",
+      "endpoint": "https://x402-pkg-shield.xiaolin-tools.workers.dev/v1/pkg/pypi-audit",
+      "method": "GET",
+      "parameters": {
+        "name": "requests"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "8000"
+      }
+    },
+    {
+      "toolName": "xiaolin_pkg_shield_v1_pkg_manifest_audit",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-pkg-shield",
+      "mcpUrl": "https://x402-pkg-shield.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin Package Shield via x402 Base Mainnet USDC ($0.015)",
+      "endpoint": "https://x402-pkg-shield.xiaolin-tools.workers.dev/v1/pkg/manifest-audit",
+      "method": "GET",
+      "parameters": {
+        "ecosystem": "npm",
+        "packages": "express@4.21.2"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "15000"
+      }
+    },
+    {
+      "toolName": "xiaolin_live_docs_v1_docs_release_notes",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-live-docs",
+      "mcpUrl": "https://x402-live-docs.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin Live Docs via x402 Base Mainnet USDC ($0.005)",
+      "endpoint": "https://x402-live-docs.xiaolin-tools.workers.dev/v1/docs/release-notes",
+      "method": "GET",
+      "parameters": {
+        "repo": "modelcontextprotocol/typescript-sdk",
+        "limit": "3"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "5000"
+      }
+    },
+    {
+      "toolName": "xiaolin_live_docs_v1_docs_npm_types",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-live-docs",
+      "mcpUrl": "https://x402-live-docs.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin Live Docs via x402 Base Mainnet USDC ($0.010)",
+      "endpoint": "https://x402-live-docs.xiaolin-tools.workers.dev/v1/docs/npm-types",
+      "method": "GET",
+      "parameters": {
+        "name": "zod",
+        "version": "latest"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "10000"
+      }
+    },
+    {
+      "toolName": "xiaolin_live_docs_v1_docs_pypi_diff",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-live-docs",
+      "mcpUrl": "https://x402-live-docs.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin Live Docs via x402 Base Mainnet USDC ($0.010)",
+      "endpoint": "https://x402-live-docs.xiaolin-tools.workers.dev/v1/docs/pypi-diff",
+      "method": "GET",
+      "parameters": {
+        "name": "pydantic"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "10000"
+      }
+    },
+    {
+      "toolName": "xiaolin_crypto_intel_v1_intel_dex_liquidity",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-crypto-intel",
+      "mcpUrl": "https://x402-crypto-intel.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin Crypto Intel via x402 Base Mainnet USDC ($0.008)",
+      "endpoint": "https://x402-crypto-intel.xiaolin-tools.workers.dev/v1/intel/dex-liquidity",
+      "method": "GET",
+      "parameters": {
+        "chain": "base",
+        "token": "AERO",
+        "trade_usd": "5000"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "8000"
+      }
+    },
+    {
+      "toolName": "xiaolin_crypto_intel_v1_intel_defi_health",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-crypto-intel",
+      "mcpUrl": "https://x402-crypto-intel.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin Crypto Intel via x402 Base Mainnet USDC ($0.010)",
+      "endpoint": "https://x402-crypto-intel.xiaolin-tools.workers.dev/v1/intel/defi-health",
+      "method": "GET",
+      "parameters": {
+        "protocol": "morpho"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "10000"
+      }
+    },
+    {
+      "toolName": "xiaolin_crypto_intel_v1_intel_base_pairs",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-crypto-intel",
+      "mcpUrl": "https://x402-crypto-intel.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin Crypto Intel via x402 Base Mainnet USDC ($0.015)",
+      "endpoint": "https://x402-crypto-intel.xiaolin-tools.workers.dev/v1/intel/base-pairs",
+      "method": "GET",
+      "parameters": {
+        "min_liq": "50000",
+        "limit": "5"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "15000"
+      }
+    },
+    {
+      "toolName": "xiaolin_domain_intel_v1_domain_trust_audit",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-domain-intel",
+      "mcpUrl": "https://x402-domain-intel.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin Domain Intel via x402 Base Mainnet USDC ($0.008)",
+      "endpoint": "https://x402-domain-intel.xiaolin-tools.workers.dev/v1/domain/trust-audit",
+      "method": "GET",
+      "parameters": {
+        "domain": "base.org"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "8000"
+      }
+    },
+    {
+      "toolName": "xiaolin_domain_intel_v1_domain_email_security",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-domain-intel",
+      "mcpUrl": "https://x402-domain-intel.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin Domain Intel via x402 Base Mainnet USDC ($0.008)",
+      "endpoint": "https://x402-domain-intel.xiaolin-tools.workers.dev/v1/domain/email-security",
+      "method": "GET",
+      "parameters": {
+        "domain": "base.org"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "8000"
+      }
+    },
+    {
+      "toolName": "xiaolin_domain_intel_v1_domain_ssl_footprint",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-domain-intel",
+      "mcpUrl": "https://x402-domain-intel.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin Domain Intel via x402 Base Mainnet USDC ($0.012)",
+      "endpoint": "https://x402-domain-intel.xiaolin-tools.workers.dev/v1/domain/ssl-footprint",
+      "method": "GET",
+      "parameters": {
+        "domain": "x402.org"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "12000"
+      }
+    },
+    {
+      "toolName": "xiaolin_biotech_intel_v1_biotech_trial_status",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-biotech-intel",
+      "mcpUrl": "https://x402-biotech-intel.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin Biotech Intel via x402 Base Mainnet USDC ($0.025)",
+      "endpoint": "https://x402-biotech-intel.xiaolin-tools.workers.dev/v1/biotech/trial-status",
+      "method": "GET",
+      "parameters": {
+        "query": "tirzepatide",
+        "limit": "5"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "25000"
+      }
+    },
+    {
+      "toolName": "xiaolin_biotech_intel_v1_biotech_fda_safety",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-biotech-intel",
+      "mcpUrl": "https://x402-biotech-intel.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin Biotech Intel via x402 Base Mainnet USDC ($0.040)",
+      "endpoint": "https://x402-biotech-intel.xiaolin-tools.workers.dev/v1/biotech/fda-safety",
+      "method": "GET",
+      "parameters": {
+        "drug": "ozempic",
+        "limit": "5"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "40000"
+      }
+    },
+    {
+      "toolName": "xiaolin_biotech_intel_v1_biotech_catalyst_brief",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-biotech-intel",
+      "mcpUrl": "https://x402-biotech-intel.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin Biotech Intel via x402 Base Mainnet USDC ($0.080)",
+      "endpoint": "https://x402-biotech-intel.xiaolin-tools.workers.dev/v1/biotech/catalyst-brief",
+      "method": "GET",
+      "parameters": {
+        "target": "eli lilly",
+        "drug": "tirzepatide"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "80000"
+      }
+    },
+    {
+      "toolName": "xiaolin_gov_contracts_v1_gov_contract_awards",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-gov-contracts",
+      "mcpUrl": "https://x402-gov-contracts.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin Gov Contracts via x402 Base Mainnet USDC ($0.020)",
+      "endpoint": "https://x402-gov-contracts.xiaolin-tools.workers.dev/v1/gov/contract-awards",
+      "method": "GET",
+      "parameters": {
+        "recipient": "Palantir",
+        "limit": "5"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "20000"
+      }
+    },
+    {
+      "toolName": "xiaolin_gov_contracts_v1_gov_agency_spending",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-gov-contracts",
+      "mcpUrl": "https://x402-gov-contracts.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin Gov Contracts via x402 Base Mainnet USDC ($0.030)",
+      "endpoint": "https://x402-gov-contracts.xiaolin-tools.workers.dev/v1/gov/agency-spending",
+      "method": "GET",
+      "parameters": {
+        "agency": "Defense",
+        "limit": "5"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "30000"
+      }
+    },
+    {
+      "toolName": "xiaolin_gov_contracts_v1_gov_regulatory_brief",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-gov-contracts",
+      "mcpUrl": "https://x402-gov-contracts.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin Gov Contracts via x402 Base Mainnet USDC ($0.050)",
+      "endpoint": "https://x402-gov-contracts.xiaolin-tools.workers.dev/v1/gov/regulatory-brief",
+      "method": "GET",
+      "parameters": {
+        "entity": "Palantir",
+        "topic": "artificial intelligence"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "50000"
+      }
+    },
+    {
+      "toolName": "xiaolin_macro_treasury_v1_macro_treasury_rates",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-macro-treasury",
+      "mcpUrl": "https://x402-macro-treasury.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin Macro Treasury via x402 Base Mainnet USDC ($0.015)",
+      "endpoint": "https://x402-macro-treasury.xiaolin-tools.workers.dev/v1/macro/treasury-rates",
+      "method": "GET",
+      "parameters": {
+        "security_type": "all",
+        "limit": "12"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "15000"
+      }
+    },
+    {
+      "toolName": "xiaolin_macro_treasury_v1_macro_fiscal_statement",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-macro-treasury",
+      "mcpUrl": "https://x402-macro-treasury.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin Macro Treasury via x402 Base Mainnet USDC ($0.025)",
+      "endpoint": "https://x402-macro-treasury.xiaolin-tools.workers.dev/v1/macro/fiscal-statement",
+      "method": "GET",
+      "parameters": {
+        "limit": "6"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "25000"
+      }
+    },
+    {
+      "toolName": "xiaolin_macro_treasury_v1_macro_sovereign_compare",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-macro-treasury",
+      "mcpUrl": "https://x402-macro-treasury.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin Macro Treasury via x402 Base Mainnet USDC ($0.045)",
+      "endpoint": "https://x402-macro-treasury.xiaolin-tools.workers.dev/v1/macro/sovereign-compare",
+      "method": "GET",
+      "parameters": {
+        "countries": "USA,CHN,DEU,JPN"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "45000"
+      }
+    },
+    {
+      "toolName": "xiaolin_scholar_intel_v1_scholar_verify_doi",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-scholar-intel",
+      "mcpUrl": "https://x402-scholar-intel.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin Scholar Intel via x402 Base Mainnet USDC ($0.012)",
+      "endpoint": "https://x402-scholar-intel.xiaolin-tools.workers.dev/v1/scholar/verify-doi",
+      "method": "GET",
+      "parameters": {
+        "doi": "10.1038/nature14539"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "12000"
+      }
+    },
+    {
+      "toolName": "xiaolin_scholar_intel_v1_scholar_citation_graph",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-scholar-intel",
+      "mcpUrl": "https://x402-scholar-intel.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin Scholar Intel via x402 Base Mainnet USDC ($0.020)",
+      "endpoint": "https://x402-scholar-intel.xiaolin-tools.workers.dev/v1/scholar/citation-graph",
+      "method": "GET",
+      "parameters": {
+        "query": "attention is all you need",
+        "limit": "5"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "20000"
+      }
+    },
+    {
+      "toolName": "xiaolin_scholar_intel_v1_scholar_research_brief",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-scholar-intel",
+      "mcpUrl": "https://x402-scholar-intel.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin Scholar Intel via x402 Base Mainnet USDC ($0.035)",
+      "endpoint": "https://x402-scholar-intel.xiaolin-tools.workers.dev/v1/scholar/research-brief",
+      "method": "GET",
+      "parameters": {
+        "topic": "model context protocol",
+        "limit": "5"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "35000"
+      }
+    },
+    {
+      "toolName": "xiaolin_cve_intel_v1_cve_urgency",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-cve-intel",
+      "mcpUrl": "https://x402-cve-intel.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin CVE Intel via x402 Base Mainnet USDC ($0.015)",
+      "endpoint": "https://x402-cve-intel.xiaolin-tools.workers.dev/v1/cve/urgency",
+      "method": "GET",
+      "parameters": {
+        "cve": "CVE-2021-44228"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "15000"
+      }
+    },
+    {
+      "toolName": "xiaolin_cve_intel_v1_cve_kev_radar",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-cve-intel",
+      "mcpUrl": "https://x402-cve-intel.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin CVE Intel via x402 Base Mainnet USDC ($0.025)",
+      "endpoint": "https://x402-cve-intel.xiaolin-tools.workers.dev/v1/cve/kev-radar",
+      "method": "GET",
+      "parameters": {
+        "vendor": "Microsoft",
+        "limit": "5"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "25000"
+      }
+    },
+    {
+      "toolName": "xiaolin_cve_intel_v1_cve_batch_triage",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-cve-intel",
+      "mcpUrl": "https://x402-cve-intel.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin CVE Intel via x402 Base Mainnet USDC ($0.050)",
+      "endpoint": "https://x402-cve-intel.xiaolin-tools.workers.dev/v1/cve/batch-triage",
+      "method": "GET",
+      "parameters": {
+        "cves": "CVE-2021-44228,CVE-2024-3094,CVE-2023-38545"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "50000"
+      }
+    },
+    {
+      "toolName": "xiaolin_contract_audit_v1_contract_proxy_resolve",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-contract-audit",
+      "mcpUrl": "https://x402-contract-audit.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin Base Contract Audit via x402 Base Mainnet USDC ($0.012)",
+      "endpoint": "https://x402-contract-audit.xiaolin-tools.workers.dev/v1/contract/proxy-resolve",
+      "method": "GET",
+      "parameters": {
+        "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "12000"
+      }
+    },
+    {
+      "toolName": "xiaolin_contract_audit_v1_contract_abi_surface",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-contract-audit",
+      "mcpUrl": "https://x402-contract-audit.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin Base Contract Audit via x402 Base Mainnet USDC ($0.020)",
+      "endpoint": "https://x402-contract-audit.xiaolin-tools.workers.dev/v1/contract/abi-surface",
+      "method": "GET",
+      "parameters": {
+        "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "20000"
+      }
+    },
+    {
+      "toolName": "xiaolin_contract_audit_v1_contract_security_dossier",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-contract-audit",
+      "mcpUrl": "https://x402-contract-audit.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin Base Contract Audit via x402 Base Mainnet USDC ($0.040)",
+      "endpoint": "https://x402-contract-audit.xiaolin-tools.workers.dev/v1/contract/security-dossier",
+      "method": "GET",
+      "parameters": {
+        "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "40000"
+      }
+    },
+    {
+      "toolName": "xiaolin_oss_audit_v1_oss_dependency_audit",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-oss-audit",
+      "mcpUrl": "https://x402-oss-audit.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin OSS Audit via x402 Base Mainnet USDC ($0.015)",
+      "endpoint": "https://x402-oss-audit.xiaolin-tools.workers.dev/v1/oss/dependency-audit",
+      "method": "GET",
+      "parameters": {
+        "ecosystem": "npm",
+        "name": "express"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "15000"
+      }
+    },
+    {
+      "toolName": "xiaolin_oss_audit_v1_oss_openssf_scorecard",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-oss-audit",
+      "mcpUrl": "https://x402-oss-audit.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin OSS Audit via x402 Base Mainnet USDC ($0.020)",
+      "endpoint": "https://x402-oss-audit.xiaolin-tools.workers.dev/v1/oss/openssf-scorecard",
+      "method": "GET",
+      "parameters": {
+        "repo": "github.com/expressjs/express"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "20000"
+      }
+    },
+    {
+      "toolName": "xiaolin_oss_audit_v1_oss_compliance_dossier",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-oss-audit",
+      "mcpUrl": "https://x402-oss-audit.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin OSS Audit via x402 Base Mainnet USDC ($0.045)",
+      "endpoint": "https://x402-oss-audit.xiaolin-tools.workers.dev/v1/oss/compliance-dossier",
+      "method": "GET",
+      "parameters": {
+        "ecosystem": "cargo",
+        "name": "serde"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "45000"
+      }
+    }
+  ]
+}

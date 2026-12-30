@@ -117,6 +117,23 @@
       "helper": "withX402Client",
       "network": "eip155:8453",
       "example_mcp_url": "https://x402-macro-treasury.xiaolin-tools.workers.dev/mcp"
+    },
+    "elizaos_x402_swarms": {
+      "compatible_packages": [
+        "@piprail/elizaos-plugin",
+        "plugin-x402-swarms"
+      ],
+      "catalog_file": "elizaos-goat-plugins.json",
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96"
+    },
+    "goat_sdk_action_provider": {
+      "interface": "ActionProvider.getTools()",
+      "catalog_file": "elizaos-goat-plugins.json",
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96"
     }
   },
   "servers": {

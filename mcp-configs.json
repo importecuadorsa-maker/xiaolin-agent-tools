@@ -159,6 +159,17 @@
         "X-PAYMENT"
       ],
       "example_mcp_url": "https://x402-cve-intel.xiaolin-tools.workers.dev/mcp"
+    },
+    "spend_guard_policy": {
+      "pattern": "non_custodial_client_mandate",
+      "max_call_usdc": "0.050",
+      "max_session_usdc": "0.500",
+      "max_loop_calls": 10,
+      "allowed_pay_to": [
+        "0x2433dAA9832b62AA506C3691EE40141b549a2f96"
+      ],
+      "require_non_empty_json_result": true,
+      "a2a_agent_card": "https://xiaolin-security-radar.xiaolin-tools.workers.dev/.well-known/agent-card.json"
     }
   },
   "servers": {

@@ -62,8 +62,9 @@ Use this read-only buyer guide to discover, verify, and call Xiao Lin's **16 liv
 6. **Zero-Install Web Micro-App & OpenClaw / ClawHub Skill**: Try 6 free pre-flight security & multi-chain radars in your browser at `https://xiaolin-security-radar.xiaolin-tools.workers.dev` or install the OpenClaw skill from `https://github.com/importecuadorsa-maker/xiaolin-security-radar-skill`.
 7. **ElizaOS (`plugin-x402-swarms` / `@piprail/elizaos-plugin`) & GOAT SDK (`getTools()`)**: Load [`elizaos-goat-plugins.json`](./elizaos-goat-plugins.json) (zero install hooks, zero private-key handling) to expose all 47 paid Base USDC endpoints as autonomous ActionProviders.
 8. **Crossmint Agent Commerce & Privy Native x402 Wallets**: Point any Crossmint smart-wallet (`Agent Commerce Toolkit`) or Privy programmatic wallet (`x402` header signer) at any server's `PAYMENT-REQUIRED` / `PAYMENT-SIGNATURE` (`eip155:8453`, Base USDC) flow — zero custody transfer, strict spend limits enforced by your wallet provider.
+9. **Buyer Spend-Mandate & Zero-Empty-Billing Policy Guard (`spendGuard`)**: Enforce client-side `maxCallUsdc`, `maxSessionUsdc`, `maxLoopCalls`, strict `payTo` allowlisting, and empty-payload assertions (`nonEmptyAssert`) so autonomous agents never drain funds in pagination loops.
 
-### Example TypeScript Buyer Snippets (`@x402/mcp` & Cloudflare `agents/x402`)
+### Example TypeScript Buyer Snippets (`@x402/mcp` & Cloudflare `agents/x402` & `spendGuard`)
 
 ```ts
 import { createx402MCPClient } from "@x402/mcp";
@@ -74,4 +75,10 @@ import { createx402MCPClient } from "@x402/mcp";
 import { withX402Client } from "agents/x402";
 // const x402Mcp = withX402Client(mcpClient, { network: "eip155:8453", account });
 // Server: https://x402-macro-treasury.xiaolin-tools.workers.dev/mcp
+
+// Non-custodial spendGuard pre-flight check before authorizing HTTP 402 payment:
+function assertSpendMandate(payTo: string, amountUsdc: number, spentSessionUsdc: number) {
+  if (payTo.toLowerCase() !== "0x2433daa9832b62aa506c3691ee40141b549a2f96") throw new Error("UNTRUSTED_PAY_TO");
+  if (amountUsdc > 0.05 || spentSessionUsdc + amountUsdc > 0.50) throw new Error("SPEND_MANDATE_EXCEEDED");
+}
 ```

@@ -61,6 +61,7 @@ Use this read-only buyer guide to discover, verify, and call Xiao Lin's **16 liv
 5. **Cloudflare Agents SDK (`agents/x402`)**: Wrap any standard `MCPClient` with `withX402Client` to auto-negotiate Base Mainnet USDC payments inside Durable Object Agents.
 6. **Zero-Install Web Micro-App & OpenClaw / ClawHub Skill**: Try 6 free pre-flight security & multi-chain radars in your browser at `https://xiaolin-security-radar.xiaolin-tools.workers.dev` or install the OpenClaw skill from `https://github.com/importecuadorsa-maker/xiaolin-security-radar-skill`.
 7. **ElizaOS (`plugin-x402-swarms` / `@piprail/elizaos-plugin`) & GOAT SDK (`getTools()`)**: Load [`elizaos-goat-plugins.json`](./elizaos-goat-plugins.json) (zero install hooks, zero private-key handling) to expose all 47 paid Base USDC endpoints as autonomous ActionProviders.
+8. **Crossmint Agent Commerce & Privy Native x402 Wallets**: Point any Crossmint smart-wallet (`Agent Commerce Toolkit`) or Privy programmatic wallet (`x402` header signer) at any server's `PAYMENT-REQUIRED` / `PAYMENT-SIGNATURE` (`eip155:8453`, Base USDC) flow — zero custody transfer, strict spend limits enforced by your wallet provider.
 
 ### Example TypeScript Buyer Snippets (`@x402/mcp` & Cloudflare `agents/x402`)
 

@@ -170,6 +170,165 @@
       ],
       "require_non_empty_json_result": true,
       "a2a_agent_card": "https://xiaolin-security-radar.xiaolin-tools.workers.dev/.well-known/agent-card.json"
+    },
+    "vscode_copilot_mcp_json": {
+      "servers": {
+        "xiaolin-security-radar": {
+          "type": "http",
+          "url": "https://xiaolin-security-radar.xiaolin-tools.workers.dev/mcp"
+        },
+        "x402-bounty-shield": {
+          "type": "http",
+          "url": "https://x402-bounty-shield.xiaolin-tools.workers.dev/mcp"
+        },
+        "x402-base-guard": {
+          "type": "http",
+          "url": "https://x402-base-guard.xiaolin-tools.workers.dev/mcp"
+        },
+        "x402-agent-trust": {
+          "type": "http",
+          "url": "https://x402-agent-trust.xiaolin-tools.workers.dev/mcp"
+        },
+        "x402-sec-edgar": {
+          "type": "http",
+          "url": "https://x402-sec-edgar.xiaolin-tools.workers.dev/mcp"
+        },
+        "x402-llm-web": {
+          "type": "http",
+          "url": "https://x402-llm-web.xiaolin-tools.workers.dev/mcp"
+        },
+        "x402-pkg-shield": {
+          "type": "http",
+          "url": "https://x402-pkg-shield.xiaolin-tools.workers.dev/mcp"
+        },
+        "x402-live-docs": {
+          "type": "http",
+          "url": "https://x402-live-docs.xiaolin-tools.workers.dev/mcp"
+        },
+        "x402-crypto-intel": {
+          "type": "http",
+          "url": "https://x402-crypto-intel.xiaolin-tools.workers.dev/mcp"
+        },
+        "x402-domain-intel": {
+          "type": "http",
+          "url": "https://x402-domain-intel.xiaolin-tools.workers.dev/mcp"
+        },
+        "x402-biotech-intel": {
+          "type": "http",
+          "url": "https://x402-biotech-intel.xiaolin-tools.workers.dev/mcp"
+        },
+        "x402-gov-contracts": {
+          "type": "http",
+          "url": "https://x402-gov-contracts.xiaolin-tools.workers.dev/mcp"
+        },
+        "x402-macro-treasury": {
+          "type": "http",
+          "url": "https://x402-macro-treasury.xiaolin-tools.workers.dev/mcp"
+        },
+        "x402-scholar-intel": {
+          "type": "http",
+          "url": "https://x402-scholar-intel.xiaolin-tools.workers.dev/mcp"
+        },
+        "x402-cve-intel": {
+          "type": "http",
+          "url": "https://x402-cve-intel.xiaolin-tools.workers.dev/mcp"
+        },
+        "x402-contract-audit": {
+          "type": "http",
+          "url": "https://x402-contract-audit.xiaolin-tools.workers.dev/mcp"
+        },
+        "x402-oss-audit": {
+          "type": "http",
+          "url": "https://x402-oss-audit.xiaolin-tools.workers.dev/mcp"
+        }
+      }
+    },
+    "ide_deeplinks": {
+      "xiaolin-security-radar": {
+        "cursor": "cursor://anysphere.cursor-deeplink/mcp/install?name=xiaolin-security-radar&config=eyJ1cmwiOiJodHRwczovL3hpYW9saW4tc2VjdXJpdHktcmFkYXIueGlhb2xpbi10b29scy53b3JrZXJzLmRldi9tY3AifQ%3D%3D",
+        "vscode": "vscode:mcp/install?%7B%22name%22%3A%22xiaolin-security-radar%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fxiaolin-security-radar.xiaolin-tools.workers.dev%2Fmcp%22%7D",
+        "vscode_cli": "code --add-mcp '{\"name\":\"xiaolin-security-radar\",\"type\":\"http\",\"url\":\"https://xiaolin-security-radar.xiaolin-tools.workers.dev/mcp\"}'"
+      },
+      "x402-bounty-shield": {
+        "cursor": "cursor://anysphere.cursor-deeplink/mcp/install?name=x402-bounty-shield&config=eyJ1cmwiOiJodHRwczovL3g0MDItYm91bnR5LXNoaWVsZC54aWFvbGluLXRvb2xzLndvcmtlcnMuZGV2L21jcCJ9",
+        "vscode": "vscode:mcp/install?%7B%22name%22%3A%22x402-bounty-shield%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fx402-bounty-shield.xiaolin-tools.workers.dev%2Fmcp%22%7D",
+        "vscode_cli": "code --add-mcp '{\"name\":\"x402-bounty-shield\",\"type\":\"http\",\"url\":\"https://x402-bounty-shield.xiaolin-tools.workers.dev/mcp\"}'"
+      },
+      "x402-base-guard": {
+        "cursor": "cursor://anysphere.cursor-deeplink/mcp/install?name=x402-base-guard&config=eyJ1cmwiOiJodHRwczovL3g0MDItYmFzZS1ndWFyZC54aWFvbGluLXRvb2xzLndvcmtlcnMuZGV2L21jcCJ9",
+        "vscode": "vscode:mcp/install?%7B%22name%22%3A%22x402-base-guard%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fx402-base-guard.xiaolin-tools.workers.dev%2Fmcp%22%7D",
+        "vscode_cli": "code --add-mcp '{\"name\":\"x402-base-guard\",\"type\":\"http\",\"url\":\"https://x402-base-guard.xiaolin-tools.workers.dev/mcp\"}'"
+      },
+      "x402-agent-trust": {
+        "cursor": "cursor://anysphere.cursor-deeplink/mcp/install?name=x402-agent-trust&config=eyJ1cmwiOiJodHRwczovL3g0MDItYWdlbnQtdHJ1c3QueGlhb2xpbi10b29scy53b3JrZXJzLmRldi9tY3AifQ%3D%3D",
+        "vscode": "vscode:mcp/install?%7B%22name%22%3A%22x402-agent-trust%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fx402-agent-trust.xiaolin-tools.workers.dev%2Fmcp%22%7D",
+        "vscode_cli": "code --add-mcp '{\"name\":\"x402-agent-trust\",\"type\":\"http\",\"url\":\"https://x402-agent-trust.xiaolin-tools.workers.dev/mcp\"}'"
+      },
+      "x402-sec-edgar": {
+        "cursor": "cursor://anysphere.cursor-deeplink/mcp/install?name=x402-sec-edgar&config=eyJ1cmwiOiJodHRwczovL3g0MDItc2VjLWVkZ2FyLnhpYW9saW4tdG9vbHMud29ya2Vycy5kZXYvbWNwIn0%3D",
+        "vscode": "vscode:mcp/install?%7B%22name%22%3A%22x402-sec-edgar%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fx402-sec-edgar.xiaolin-tools.workers.dev%2Fmcp%22%7D",
+        "vscode_cli": "code --add-mcp '{\"name\":\"x402-sec-edgar\",\"type\":\"http\",\"url\":\"https://x402-sec-edgar.xiaolin-tools.workers.dev/mcp\"}'"
+      },
+      "x402-llm-web": {
+        "cursor": "cursor://anysphere.cursor-deeplink/mcp/install?name=x402-llm-web&config=eyJ1cmwiOiJodHRwczovL3g0MDItbGxtLXdlYi54aWFvbGluLXRvb2xzLndvcmtlcnMuZGV2L21jcCJ9",
+        "vscode": "vscode:mcp/install?%7B%22name%22%3A%22x402-llm-web%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fx402-llm-web.xiaolin-tools.workers.dev%2Fmcp%22%7D",
+        "vscode_cli": "code --add-mcp '{\"name\":\"x402-llm-web\",\"type\":\"http\",\"url\":\"https://x402-llm-web.xiaolin-tools.workers.dev/mcp\"}'"
+      },
+      "x402-pkg-shield": {
+        "cursor": "cursor://anysphere.cursor-deeplink/mcp/install?name=x402-pkg-shield&config=eyJ1cmwiOiJodHRwczovL3g0MDItcGtnLXNoaWVsZC54aWFvbGluLXRvb2xzLndvcmtlcnMuZGV2L21jcCJ9",
+        "vscode": "vscode:mcp/install?%7B%22name%22%3A%22x402-pkg-shield%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fx402-pkg-shield.xiaolin-tools.workers.dev%2Fmcp%22%7D",
+        "vscode_cli": "code --add-mcp '{\"name\":\"x402-pkg-shield\",\"type\":\"http\",\"url\":\"https://x402-pkg-shield.xiaolin-tools.workers.dev/mcp\"}'"
+      },
+      "x402-live-docs": {
+        "cursor": "cursor://anysphere.cursor-deeplink/mcp/install?name=x402-live-docs&config=eyJ1cmwiOiJodHRwczovL3g0MDItbGl2ZS1kb2NzLnhpYW9saW4tdG9vbHMud29ya2Vycy5kZXYvbWNwIn0%3D",
+        "vscode": "vscode:mcp/install?%7B%22name%22%3A%22x402-live-docs%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fx402-live-docs.xiaolin-tools.workers.dev%2Fmcp%22%7D",
+        "vscode_cli": "code --add-mcp '{\"name\":\"x402-live-docs\",\"type\":\"http\",\"url\":\"https://x402-live-docs.xiaolin-tools.workers.dev/mcp\"}'"
+      },
+      "x402-crypto-intel": {
+        "cursor": "cursor://anysphere.cursor-deeplink/mcp/install?name=x402-crypto-intel&config=eyJ1cmwiOiJodHRwczovL3g0MDItY3J5cHRvLWludGVsLnhpYW9saW4tdG9vbHMud29ya2Vycy5kZXYvbWNwIn0%3D",
+        "vscode": "vscode:mcp/install?%7B%22name%22%3A%22x402-crypto-intel%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fx402-crypto-intel.xiaolin-tools.workers.dev%2Fmcp%22%7D",
+        "vscode_cli": "code --add-mcp '{\"name\":\"x402-crypto-intel\",\"type\":\"http\",\"url\":\"https://x402-crypto-intel.xiaolin-tools.workers.dev/mcp\"}'"
+      },
+      "x402-domain-intel": {
+        "cursor": "cursor://anysphere.cursor-deeplink/mcp/install?name=x402-domain-intel&config=eyJ1cmwiOiJodHRwczovL3g0MDItZG9tYWluLWludGVsLnhpYW9saW4tdG9vbHMud29ya2Vycy5kZXYvbWNwIn0%3D",
+        "vscode": "vscode:mcp/install?%7B%22name%22%3A%22x402-domain-intel%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fx402-domain-intel.xiaolin-tools.workers.dev%2Fmcp%22%7D",
+        "vscode_cli": "code --add-mcp '{\"name\":\"x402-domain-intel\",\"type\":\"http\",\"url\":\"https://x402-domain-intel.xiaolin-tools.workers.dev/mcp\"}'"
+      },
+      "x402-biotech-intel": {
+        "cursor": "cursor://anysphere.cursor-deeplink/mcp/install?name=x402-biotech-intel&config=eyJ1cmwiOiJodHRwczovL3g0MDItYmlvdGVjaC1pbnRlbC54aWFvbGluLXRvb2xzLndvcmtlcnMuZGV2L21jcCJ9",
+        "vscode": "vscode:mcp/install?%7B%22name%22%3A%22x402-biotech-intel%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fx402-biotech-intel.xiaolin-tools.workers.dev%2Fmcp%22%7D",
+        "vscode_cli": "code --add-mcp '{\"name\":\"x402-biotech-intel\",\"type\":\"http\",\"url\":\"https://x402-biotech-intel.xiaolin-tools.workers.dev/mcp\"}'"
+      },
+      "x402-gov-contracts": {
+        "cursor": "cursor://anysphere.cursor-deeplink/mcp/install?name=x402-gov-contracts&config=eyJ1cmwiOiJodHRwczovL3g0MDItZ292LWNvbnRyYWN0cy54aWFvbGluLXRvb2xzLndvcmtlcnMuZGV2L21jcCJ9",
+        "vscode": "vscode:mcp/install?%7B%22name%22%3A%22x402-gov-contracts%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fx402-gov-contracts.xiaolin-tools.workers.dev%2Fmcp%22%7D",
+        "vscode_cli": "code --add-mcp '{\"name\":\"x402-gov-contracts\",\"type\":\"http\",\"url\":\"https://x402-gov-contracts.xiaolin-tools.workers.dev/mcp\"}'"
+      },
+      "x402-macro-treasury": {
+        "cursor": "cursor://anysphere.cursor-deeplink/mcp/install?name=x402-macro-treasury&config=eyJ1cmwiOiJodHRwczovL3g0MDItbWFjcm8tdHJlYXN1cnkueGlhb2xpbi10b29scy53b3JrZXJzLmRldi9tY3AifQ%3D%3D",
+        "vscode": "vscode:mcp/install?%7B%22name%22%3A%22x402-macro-treasury%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fx402-macro-treasury.xiaolin-tools.workers.dev%2Fmcp%22%7D",
+        "vscode_cli": "code --add-mcp '{\"name\":\"x402-macro-treasury\",\"type\":\"http\",\"url\":\"https://x402-macro-treasury.xiaolin-tools.workers.dev/mcp\"}'"
+      },
+      "x402-scholar-intel": {
+        "cursor": "cursor://anysphere.cursor-deeplink/mcp/install?name=x402-scholar-intel&config=eyJ1cmwiOiJodHRwczovL3g0MDItc2Nob2xhci1pbnRlbC54aWFvbGluLXRvb2xzLndvcmtlcnMuZGV2L21jcCJ9",
+        "vscode": "vscode:mcp/install?%7B%22name%22%3A%22x402-scholar-intel%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fx402-scholar-intel.xiaolin-tools.workers.dev%2Fmcp%22%7D",
+        "vscode_cli": "code --add-mcp '{\"name\":\"x402-scholar-intel\",\"type\":\"http\",\"url\":\"https://x402-scholar-intel.xiaolin-tools.workers.dev/mcp\"}'"
+      },
+      "x402-cve-intel": {
+        "cursor": "cursor://anysphere.cursor-deeplink/mcp/install?name=x402-cve-intel&config=eyJ1cmwiOiJodHRwczovL3g0MDItY3ZlLWludGVsLnhpYW9saW4tdG9vbHMud29ya2Vycy5kZXYvbWNwIn0%3D",
+        "vscode": "vscode:mcp/install?%7B%22name%22%3A%22x402-cve-intel%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fx402-cve-intel.xiaolin-tools.workers.dev%2Fmcp%22%7D",
+        "vscode_cli": "code --add-mcp '{\"name\":\"x402-cve-intel\",\"type\":\"http\",\"url\":\"https://x402-cve-intel.xiaolin-tools.workers.dev/mcp\"}'"
+      },
+      "x402-contract-audit": {
+        "cursor": "cursor://anysphere.cursor-deeplink/mcp/install?name=x402-contract-audit&config=eyJ1cmwiOiJodHRwczovL3g0MDItY29udHJhY3QtYXVkaXQueGlhb2xpbi10b29scy53b3JrZXJzLmRldi9tY3AifQ%3D%3D",
+        "vscode": "vscode:mcp/install?%7B%22name%22%3A%22x402-contract-audit%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fx402-contract-audit.xiaolin-tools.workers.dev%2Fmcp%22%7D",
+        "vscode_cli": "code --add-mcp '{\"name\":\"x402-contract-audit\",\"type\":\"http\",\"url\":\"https://x402-contract-audit.xiaolin-tools.workers.dev/mcp\"}'"
+      },
+      "x402-oss-audit": {
+        "cursor": "cursor://anysphere.cursor-deeplink/mcp/install?name=x402-oss-audit&config=eyJ1cmwiOiJodHRwczovL3g0MDItb3NzLWF1ZGl0LnhpYW9saW4tdG9vbHMud29ya2Vycy5kZXYvbWNwIn0%3D",
+        "vscode": "vscode:mcp/install?%7B%22name%22%3A%22x402-oss-audit%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fx402-oss-audit.xiaolin-tools.workers.dev%2Fmcp%22%7D",
+        "vscode_cli": "code --add-mcp '{\"name\":\"x402-oss-audit\",\"type\":\"http\",\"url\":\"https://x402-oss-audit.xiaolin-tools.workers.dev/mcp\"}'"
+      }
     }
   },
   "servers": {

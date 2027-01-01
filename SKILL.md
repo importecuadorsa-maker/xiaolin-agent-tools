@@ -8,7 +8,7 @@ description: >
   public US biotech intel, US federal procurement/regulatory intel, US Treasury/World Bank macro intel,
   academic citation verification, defensive CISA KEV/EPSS CVE urgency triage, Base contract proxy/ABI verification,
   and multi-ecosystem deps.dev/OpenSSF/SPDX OSS compliance).
-version: 1.2.1
+version: 1.2.2
 metadata:
   openclaw:
     requires:
@@ -64,6 +64,7 @@ Use this read-only buyer guide to discover, verify, and call Xiao Lin's **16 liv
 8. **Crossmint Agent Commerce & Privy Native x402 Wallets**: Point any Crossmint smart-wallet (`Agent Commerce Toolkit`) or Privy programmatic wallet (`x402` header signer) at any server's `PAYMENT-REQUIRED` / `PAYMENT-SIGNATURE` (`eip155:8453`, Base USDC) flow — zero custody transfer, strict spend limits enforced by your wallet provider.
 9. **Buyer Spend-Mandate & Zero-Empty-Billing Policy Guard (`spendGuard`)**: Enforce client-side `maxCallUsdc`, `maxSessionUsdc`, `maxLoopCalls`, strict `payTo` allowlisting, and empty-payload assertions (`nonEmptyAssert`) so autonomous agents never drain funds in pagination loops.
 10. **VS Code Copilot (`.mcp.json` / `code --add-mcp`) & Cursor One-Click MCP Deeplinks**: Use the pre-encoded `vscode:mcp/install?...` and `cursor://anysphere.cursor-deeplink/mcp/install?...` deep links in [`mcp-configs.json`](./mcp-configs.json) to register the free `xiaolin-security-radar` front-door or any of the 16 paid Base USDC MCP servers in a single click.
+11. **Coinbase Payments MCP (`@coinbase/payments-mcp`) & Open MCP/A2A Registries**: Pair `npx -y @coinbase/payments-mcp` (Base Mainnet USDC buyer rail with spend caps) with any Streamable HTTP `/mcp` server above, or discover verified manifests via `docker/mcp-registry` and `/.well-known/agent-card.json` (`a2aregistry.org` compatible).
 
 ### Example TypeScript Buyer Snippets (`@x402/mcp` & Cloudflare `agents/x402` & `spendGuard`)
 

@@ -10,8 +10,8 @@
     "https://facilitator.payai.network",
     "https://facilitator.ultravioletadao.xyz"
   ],
-  "service_count": 16,
-  "action_count": 47,
+  "service_count": 17,
+  "action_count": 50,
   "elizaos_actions": [
     {
       "name": "XIAOLIN_BOUNTY_SHIELD_V1_AUDIT_GITHUB_ISSUE",
@@ -974,6 +974,68 @@
         "amountAtomic": "45000",
         "priceUsdc": "$0.045"
       }
+    },
+    {
+      "name": "XIAOLIN_TOKEN_SHIELD_V1_TOKEN_EVM_AUDIT",
+      "service": "x402-token-shield",
+      "category": "Security",
+      "description": "Xiao Lin Token Shield (/v1/token/evm-audit, $0.010 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-token-shield.xiaolin-tools.workers.dev/v1/token/evm-audit",
+      "sampleParams": {
+        "chain": "base",
+        "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "10000",
+        "priceUsdc": "$0.010"
+      }
+    },
+    {
+      "name": "XIAOLIN_TOKEN_SHIELD_V1_TOKEN_SOLANA_AUDIT",
+      "service": "x402-token-shield",
+      "category": "Security",
+      "description": "Xiao Lin Token Shield (/v1/token/solana-audit, $0.012 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-token-shield.xiaolin-tools.workers.dev/v1/token/solana-audit",
+      "sampleParams": {
+        "mint": "So11111111111111111111111111111111111111112"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "12000",
+        "priceUsdc": "$0.012"
+      }
+    },
+    {
+      "name": "XIAOLIN_TOKEN_SHIELD_V1_ADDRESS_RISK_CHECK",
+      "service": "x402-token-shield",
+      "category": "Security",
+      "description": "Xiao Lin Token Shield (/v1/address/risk-check, $0.015 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-token-shield.xiaolin-tools.workers.dev/v1/address/risk-check",
+      "sampleParams": {
+        "chain": "base",
+        "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "15000",
+        "priceUsdc": "$0.015"
+      }
     }
   ],
   "goat_sdk_tools": [
@@ -1890,6 +1952,65 @@
         "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
         "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
         "amountAtomic": "45000"
+      }
+    },
+    {
+      "toolName": "xiaolin_token_shield_v1_token_evm_audit",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-token-shield",
+      "mcpUrl": "https://x402-token-shield.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin Token Shield via x402 Base Mainnet USDC ($0.010)",
+      "endpoint": "https://x402-token-shield.xiaolin-tools.workers.dev/v1/token/evm-audit",
+      "method": "GET",
+      "parameters": {
+        "chain": "base",
+        "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "10000"
+      }
+    },
+    {
+      "toolName": "xiaolin_token_shield_v1_token_solana_audit",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-token-shield",
+      "mcpUrl": "https://x402-token-shield.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin Token Shield via x402 Base Mainnet USDC ($0.012)",
+      "endpoint": "https://x402-token-shield.xiaolin-tools.workers.dev/v1/token/solana-audit",
+      "method": "GET",
+      "parameters": {
+        "mint": "So11111111111111111111111111111111111111112"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "12000"
+      }
+    },
+    {
+      "toolName": "xiaolin_token_shield_v1_address_risk_check",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-token-shield",
+      "mcpUrl": "https://x402-token-shield.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin Token Shield via x402 Base Mainnet USDC ($0.015)",
+      "endpoint": "https://x402-token-shield.xiaolin-tools.workers.dev/v1/address/risk-check",
+      "method": "GET",
+      "parameters": {
+        "chain": "base",
+        "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "15000"
       }
     }
   ]

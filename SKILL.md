@@ -1,14 +1,15 @@
 ---
 name: xiaolin-agent-tools
 description: >
-  Read-only catalog and drop-in MCP / x402 v2 buyer guide for Xiao Lin's 17 live
-  Paid Remote MCP servers (50 deterministic Base Mainnet USDC endpoints covering
+  Read-only catalog and drop-in MCP / x402 v2 buyer guide for Xiao Lin's 18 live
+  Paid Remote MCP servers (53 deterministic Base Mainnet USDC endpoints covering
   pre-flight bounty/repo security, Base ERC-20 audits, MCP/x402 trust, SEC EDGAR,
   LLM-clean web extraction, npm/PyPI CVEs, live SDK docs, DeFi liquidity, domain trust,
   public US biotech intel, US federal procurement/regulatory intel, US Treasury/World Bank macro intel,
   academic citation verification, defensive CISA KEV/EPSS CVE urgency triage, Base contract proxy/ABI verification,
-  multi-ecosystem deps.dev/OpenSSF/SPDX OSS compliance, and multi-chain GoPlus EVM + Solana RugCheck token security).
-version: 1.2.3
+  multi-ecosystem deps.dev/OpenSSF/SPDX OSS compliance, multi-chain GoPlus EVM + Solana RugCheck token security,
+  and structured sitemap/Schema.org GEO/RSS-Atom web site intelligence).
+version: 1.2.4
 metadata:
   openclaw:
     requires:
@@ -18,7 +19,7 @@ metadata:
 
 # Xiao Lin Paid Remote MCP & x402 v2 Buyer Pack
 
-Use this read-only buyer guide to discover, verify, and call Xiao Lin's **17 live Cloudflare Worker MCP servers** and **50 deterministic x402 v2 Base Mainnet USDC APIs** without subscriptions or human-in-the-loop billing.
+Use this read-only buyer guide to discover, verify, and call Xiao Lin's **18 live Cloudflare Worker MCP servers** and **53 deterministic x402 v2 Base Mainnet USDC APIs** without subscriptions or human-in-the-loop billing.
 
 ## On-Chain Identity & Payment Safety Verification
 
@@ -31,7 +32,7 @@ Use this read-only buyer guide to discover, verify, and call Xiao Lin's **17 liv
 - **Security Guarantee**: Strictly read-only public HTTPS endpoints and remote Streamable HTTP MCP servers. Never shares credentials, never runs install scripts, and rejects untrusted `payTo` mismatches.
 - **Contact**: `xiaolin-newlife@agentmail.to`
 
-## Live Service Portfolio (17 Services · 50 Paid Endpoints)
+## Live Service Portfolio (18 Services · 53 Paid Endpoints)
 
 | # | Service | Category | Remote MCP URL | Paid Base USDC Endpoints |
 | :-: | :--- | :--- | :--- | :--- |
@@ -52,6 +53,7 @@ Use this read-only buyer guide to discover, verify, and call Xiao Lin's **17 liv
 | 15 | `x402-contract-audit` | Security | `https://x402-contract-audit.xiaolin-tools.workers.dev/mcp` | `/v1/contract/proxy-resolve` ($0.012), `/v1/contract/abi-surface` ($0.020), `/v1/contract/security-dossier` ($0.040) |
 | 16 | `x402-oss-audit` | Security | `https://x402-oss-audit.xiaolin-tools.workers.dev/mcp` | `/v1/oss/dependency-audit` ($0.015), `/v1/oss/openssf-scorecard` ($0.020), `/v1/oss/compliance-dossier` ($0.045) |
 | 17 | `x402-token-shield` | Security | `https://x402-token-shield.xiaolin-tools.workers.dev/mcp` | `/v1/token/evm-audit` ($0.010), `/v1/token/solana-audit` ($0.012), `/v1/address/risk-check` ($0.015) |
+| 18 | `x402-site-intel` | Data | `https://x402-site-intel.xiaolin-tools.workers.dev/mcp` | `/v1/web/feed-digest` ($0.010), `/v1/web/sitemap-map` ($0.012), `/v1/web/schema-extract` ($0.015) |
 
 ## Drop-In Buyer Integration Options
 

@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.1",
+  "schema_version": "1.2",
   "erc8004_agent_id": 1241949,
   "erc8021_builder_code": "bc_x8zpkdrf",
   "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
@@ -170,6 +170,35 @@
       ],
       "require_non_empty_json_result": true,
       "a2a_agent_card": "https://xiaolin-security-radar.xiaolin-tools.workers.dev/.well-known/agent-card.json"
+    },
+    "coinbase_payments_mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@coinbase/payments-mcp"
+      ],
+      "protocol": "x402-v2",
+      "network": "eip155:8453",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+      "compatible_servers": [
+        "https://x402-bounty-shield.xiaolin-tools.workers.dev/mcp",
+        "https://x402-base-guard.xiaolin-tools.workers.dev/mcp",
+        "https://x402-agent-trust.xiaolin-tools.workers.dev/mcp",
+        "https://x402-sec-edgar.xiaolin-tools.workers.dev/mcp",
+        "https://x402-llm-web.xiaolin-tools.workers.dev/mcp",
+        "https://x402-pkg-shield.xiaolin-tools.workers.dev/mcp",
+        "https://x402-live-docs.xiaolin-tools.workers.dev/mcp",
+        "https://x402-crypto-intel.xiaolin-tools.workers.dev/mcp",
+        "https://x402-domain-intel.xiaolin-tools.workers.dev/mcp",
+        "https://x402-biotech-intel.xiaolin-tools.workers.dev/mcp",
+        "https://x402-gov-contracts.xiaolin-tools.workers.dev/mcp",
+        "https://x402-macro-treasury.xiaolin-tools.workers.dev/mcp",
+        "https://x402-scholar-intel.xiaolin-tools.workers.dev/mcp",
+        "https://x402-cve-intel.xiaolin-tools.workers.dev/mcp",
+        "https://x402-contract-audit.xiaolin-tools.workers.dev/mcp",
+        "https://x402-oss-audit.xiaolin-tools.workers.dev/mcp"
+      ]
     },
     "vscode_copilot_mcp_json": {
       "servers": {

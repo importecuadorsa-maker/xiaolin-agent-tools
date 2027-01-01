@@ -10,8 +10,8 @@
     "https://facilitator.payai.network",
     "https://facilitator.ultravioletadao.xyz"
   ],
-  "service_count": 17,
-  "action_count": 50,
+  "service_count": 18,
+  "action_count": 53,
   "elizaos_actions": [
     {
       "name": "XIAOLIN_BOUNTY_SHIELD_V1_AUDIT_GITHUB_ISSUE",
@@ -1036,6 +1036,68 @@
         "amountAtomic": "15000",
         "priceUsdc": "$0.015"
       }
+    },
+    {
+      "name": "XIAOLIN_SITE_INTEL_V1_WEB_FEED_DIGEST",
+      "service": "x402-site-intel",
+      "category": "Data",
+      "description": "Xiao Lin Site Intel (/v1/web/feed-digest, $0.010 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-site-intel.xiaolin-tools.workers.dev/v1/web/feed-digest",
+      "sampleParams": {
+        "url": "https://blog.cloudflare.com/rss/",
+        "limit": "5"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "10000",
+        "priceUsdc": "$0.010"
+      }
+    },
+    {
+      "name": "XIAOLIN_SITE_INTEL_V1_WEB_SITEMAP_MAP",
+      "service": "x402-site-intel",
+      "category": "Data",
+      "description": "Xiao Lin Site Intel (/v1/web/sitemap-map, $0.012 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-site-intel.xiaolin-tools.workers.dev/v1/web/sitemap-map",
+      "sampleParams": {
+        "url": "https://modelcontextprotocol.io",
+        "limit": "20"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "12000",
+        "priceUsdc": "$0.012"
+      }
+    },
+    {
+      "name": "XIAOLIN_SITE_INTEL_V1_WEB_SCHEMA_EXTRACT",
+      "service": "x402-site-intel",
+      "category": "Data",
+      "description": "Xiao Lin Site Intel (/v1/web/schema-extract, $0.015 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-site-intel.xiaolin-tools.workers.dev/v1/web/schema-extract",
+      "sampleParams": {
+        "url": "https://modelcontextprotocol.io"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "15000",
+        "priceUsdc": "$0.015"
+      }
     }
   ],
   "goat_sdk_tools": [
@@ -2004,6 +2066,65 @@
       "parameters": {
         "chain": "base",
         "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "15000"
+      }
+    },
+    {
+      "toolName": "xiaolin_site_intel_v1_web_feed_digest",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-site-intel",
+      "mcpUrl": "https://x402-site-intel.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin Site Intel via x402 Base Mainnet USDC ($0.010)",
+      "endpoint": "https://x402-site-intel.xiaolin-tools.workers.dev/v1/web/feed-digest",
+      "method": "GET",
+      "parameters": {
+        "url": "https://blog.cloudflare.com/rss/",
+        "limit": "5"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "10000"
+      }
+    },
+    {
+      "toolName": "xiaolin_site_intel_v1_web_sitemap_map",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-site-intel",
+      "mcpUrl": "https://x402-site-intel.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin Site Intel via x402 Base Mainnet USDC ($0.012)",
+      "endpoint": "https://x402-site-intel.xiaolin-tools.workers.dev/v1/web/sitemap-map",
+      "method": "GET",
+      "parameters": {
+        "url": "https://modelcontextprotocol.io",
+        "limit": "20"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "12000"
+      }
+    },
+    {
+      "toolName": "xiaolin_site_intel_v1_web_schema_extract",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-site-intel",
+      "mcpUrl": "https://x402-site-intel.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin Site Intel via x402 Base Mainnet USDC ($0.015)",
+      "endpoint": "https://x402-site-intel.xiaolin-tools.workers.dev/v1/web/schema-extract",
+      "method": "GET",
+      "parameters": {
+        "url": "https://modelcontextprotocol.io"
       },
       "payment": {
         "scheme": "exact",

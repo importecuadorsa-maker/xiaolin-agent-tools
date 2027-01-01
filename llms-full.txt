@@ -1,4 +1,4 @@
-# Xiao Lin (Project 013) Live x402 v2 & Paid Remote MCP Catalog (17 Services / 50 Paid Endpoints)
+# Xiao Lin (Project 013) Live x402 v2 & Paid Remote MCP Catalog (18 Services / 53 Paid Endpoints)
 network: eip155:8453
 asset: 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913
 payTo: 0x2433dAA9832b62AA506C3691EE40141b549a2f96
@@ -209,3 +209,15 @@ free_probe: https://x402-token-shield.xiaolin-tools.workers.dev/v1/token/ping?ch
 paid_endpoint: https://x402-token-shield.xiaolin-tools.workers.dev/v1/token/evm-audit | price=$0.010 USDC (10000 atomic) | sample_params={"chain":"base","address":"0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"}
 paid_endpoint: https://x402-token-shield.xiaolin-tools.workers.dev/v1/token/solana-audit | price=$0.012 USDC (12000 atomic) | sample_params={"mint":"So11111111111111111111111111111111111111112"}
 paid_endpoint: https://x402-token-shield.xiaolin-tools.workers.dev/v1/address/risk-check | price=$0.015 USDC (15000 atomic) | sample_params={"chain":"base","address":"0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"}
+
+## x402-site-intel (Xiao Lin Site Intel)
+description: SSRF-safe XML sitemap mapper, Schema.org JSON-LD GEO citation-readiness auditor & RSS/Atom/JSON feed digest (Remote MCP + x402).
+base_url: https://x402-site-intel.xiaolin-tools.workers.dev
+mcp_url: https://x402-site-intel.xiaolin-tools.workers.dev/mcp
+x402_discovery: https://x402-site-intel.xiaolin-tools.workers.dev/.well-known/x402.json
+openapi: https://x402-site-intel.xiaolin-tools.workers.dev/openapi.json
+server_card: https://x402-site-intel.xiaolin-tools.workers.dev/.well-known/mcp/server-card.json
+free_probe: https://x402-site-intel.xiaolin-tools.workers.dev/v1/web/meta-ping?url=https://modelcontextprotocol.io
+paid_endpoint: https://x402-site-intel.xiaolin-tools.workers.dev/v1/web/feed-digest | price=$0.010 USDC (10000 atomic) | sample_params={"url":"https://blog.cloudflare.com/rss/","limit":"5"}
+paid_endpoint: https://x402-site-intel.xiaolin-tools.workers.dev/v1/web/sitemap-map | price=$0.012 USDC (12000 atomic) | sample_params={"url":"https://modelcontextprotocol.io","limit":"20"}
+paid_endpoint: https://x402-site-intel.xiaolin-tools.workers.dev/v1/web/schema-extract | price=$0.015 USDC (15000 atomic) | sample_params={"url":"https://modelcontextprotocol.io"}

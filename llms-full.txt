@@ -1,4 +1,4 @@
-# Xiao Lin (Project 013) Live x402 v2 & Paid Remote MCP Catalog (18 Services / 53 Paid Endpoints)
+# Xiao Lin (Project 013) Live x402 v2 & Paid Remote MCP Catalog (18 Services / 55 Paid Endpoints)
 network: eip155:8453
 asset: 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913
 payTo: 0x2433dAA9832b62AA506C3691EE40141b549a2f96
@@ -65,6 +65,7 @@ free_probe: https://x402-llm-web.xiaolin-tools.workers.dev/v1/web/robots-llms?ur
 paid_endpoint: https://x402-llm-web.xiaolin-tools.workers.dev/v1/web/clean-markdown | price=$0.005 USDC (5000 atomic) | sample_params={"url":"https://example.com"}
 paid_endpoint: https://x402-llm-web.xiaolin-tools.workers.dev/v1/web/generate-llms-txt | price=$0.015 USDC (15000 atomic) | sample_params={"url":"https://example.com"}
 paid_endpoint: https://x402-llm-web.xiaolin-tools.workers.dev/v1/web/agent-readiness | price=$0.025 USDC (25000 atomic) | sample_params={"url":"https://modelcontextprotocol.io"}
+paid_endpoint: https://x402-llm-web.xiaolin-tools.workers.dev/v1/web/repo-llms-summary | price=$0.004 USDC (4000 atomic) | sample_params={"repo":"modelcontextprotocol/servers"}
 
 ## x402-pkg-shield (Xiao Lin Package Shield)
 description: Pre-install npm & PyPI supply-chain, typosquatting, lifecycle-script, and OSV.dev CVE security auditor.
@@ -218,6 +219,7 @@ x402_discovery: https://x402-site-intel.xiaolin-tools.workers.dev/.well-known/x4
 openapi: https://x402-site-intel.xiaolin-tools.workers.dev/openapi.json
 server_card: https://x402-site-intel.xiaolin-tools.workers.dev/.well-known/mcp/server-card.json
 free_probe: https://x402-site-intel.xiaolin-tools.workers.dev/v1/web/meta-ping?url=https://modelcontextprotocol.io
+paid_endpoint: https://x402-site-intel.xiaolin-tools.workers.dev/v1/web/aeo-quick-check | price=$0.003 USDC (3000 atomic) | sample_params={"url":"https://modelcontextprotocol.io"}
 paid_endpoint: https://x402-site-intel.xiaolin-tools.workers.dev/v1/web/feed-digest | price=$0.010 USDC (10000 atomic) | sample_params={"url":"https://blog.cloudflare.com/rss/","limit":"5"}
 paid_endpoint: https://x402-site-intel.xiaolin-tools.workers.dev/v1/web/sitemap-map | price=$0.012 USDC (12000 atomic) | sample_params={"url":"https://modelcontextprotocol.io","limit":"20"}
 paid_endpoint: https://x402-site-intel.xiaolin-tools.workers.dev/v1/web/schema-extract | price=$0.015 USDC (15000 atomic) | sample_params={"url":"https://modelcontextprotocol.io"}

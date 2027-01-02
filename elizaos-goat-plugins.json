@@ -10,8 +10,8 @@
     "https://facilitator.payai.network",
     "https://facilitator.ultravioletadao.xyz"
   ],
-  "service_count": 18,
-  "action_count": 55,
+  "service_count": 19,
+  "action_count": 58,
   "elizaos_actions": [
     {
       "name": "XIAOLIN_BOUNTY_SHIELD_V1_AUDIT_GITHUB_ISSUE",
@@ -1138,6 +1138,70 @@
         "amountAtomic": "15000",
         "priceUsdc": "$0.015"
       }
+    },
+    {
+      "name": "XIAOLIN_PEG_BRIDGE_GUARD_V1_PEG_STABLECOIN_AUDIT",
+      "service": "x402-peg-bridge-guard",
+      "category": "DeFi/Crypto",
+      "description": "Xiao Lin Peg & Bridge Guard (/v1/peg/stablecoin-audit, $0.004 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-peg-bridge-guard.xiaolin-tools.workers.dev/v1/peg/stablecoin-audit",
+      "sampleParams": {
+        "symbol": "USDC"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "4000",
+        "priceUsdc": "$0.004"
+      }
+    },
+    {
+      "name": "XIAOLIN_PEG_BRIDGE_GUARD_V1_BRIDGE_CORRIDOR_HEALTH",
+      "service": "x402-peg-bridge-guard",
+      "category": "DeFi/Crypto",
+      "description": "Xiao Lin Peg & Bridge Guard (/v1/bridge/corridor-health, $0.008 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-peg-bridge-guard.xiaolin-tools.workers.dev/v1/bridge/corridor-health",
+      "sampleParams": {
+        "from": "base",
+        "to": "arbitrum",
+        "token": "USDC",
+        "amount_usd": "1000"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "8000",
+        "priceUsdc": "$0.008"
+      }
+    },
+    {
+      "name": "XIAOLIN_PEG_BRIDGE_GUARD_V1_PEG_MARKET_STRESS",
+      "service": "x402-peg-bridge-guard",
+      "category": "DeFi/Crypto",
+      "description": "Xiao Lin Peg & Bridge Guard (/v1/peg/market-stress, $0.015 Base USDC)",
+      "method": "GET",
+      "url": "https://x402-peg-bridge-guard.xiaolin-tools.workers.dev/v1/peg/market-stress",
+      "sampleParams": {
+        "chain": "Base",
+        "limit": "10"
+      },
+      "x402": {
+        "version": 2,
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "15000",
+        "priceUsdc": "$0.015"
+      }
     }
   ],
   "goat_sdk_tools": [
@@ -2203,6 +2267,67 @@
       "method": "GET",
       "parameters": {
         "url": "https://modelcontextprotocol.io"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "15000"
+      }
+    },
+    {
+      "toolName": "xiaolin_peg_bridge_guard_v1_peg_stablecoin_audit",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-peg-bridge-guard",
+      "mcpUrl": "https://x402-peg-bridge-guard.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin Peg & Bridge Guard via x402 Base Mainnet USDC ($0.004)",
+      "endpoint": "https://x402-peg-bridge-guard.xiaolin-tools.workers.dev/v1/peg/stablecoin-audit",
+      "method": "GET",
+      "parameters": {
+        "symbol": "USDC"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "4000"
+      }
+    },
+    {
+      "toolName": "xiaolin_peg_bridge_guard_v1_bridge_corridor_health",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-peg-bridge-guard",
+      "mcpUrl": "https://x402-peg-bridge-guard.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin Peg & Bridge Guard via x402 Base Mainnet USDC ($0.008)",
+      "endpoint": "https://x402-peg-bridge-guard.xiaolin-tools.workers.dev/v1/bridge/corridor-health",
+      "method": "GET",
+      "parameters": {
+        "from": "base",
+        "to": "arbitrum",
+        "token": "USDC",
+        "amount_usd": "1000"
+      },
+      "payment": {
+        "scheme": "exact",
+        "network": "eip155:8453",
+        "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x2433dAA9832b62AA506C3691EE40141b549a2f96",
+        "amountAtomic": "8000"
+      }
+    },
+    {
+      "toolName": "xiaolin_peg_bridge_guard_v1_peg_market_stress",
+      "provider": "XiaoLinX402ActionProvider",
+      "service": "x402-peg-bridge-guard",
+      "mcpUrl": "https://x402-peg-bridge-guard.xiaolin-tools.workers.dev/mcp",
+      "description": "Xiao Lin Peg & Bridge Guard via x402 Base Mainnet USDC ($0.015)",
+      "endpoint": "https://x402-peg-bridge-guard.xiaolin-tools.workers.dev/v1/peg/market-stress",
+      "method": "GET",
+      "parameters": {
+        "chain": "Base",
+        "limit": "10"
       },
       "payment": {
         "scheme": "exact",

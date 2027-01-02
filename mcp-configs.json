@@ -10,7 +10,7 @@
     "https://facilitator.ultravioletadao.xyz"
   ],
   "service_count": 18,
-  "paid_endpoint_count": 53,
+  "paid_endpoint_count": 55,
   "clients": {
     "cursor_claude_cline_mcpServers": {
       "x402-bounty-shield": {

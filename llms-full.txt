@@ -1,9 +1,11 @@
-# Xiao Lin (Project 013) Live x402 v2 & Paid Remote MCP Catalog (18 Services / 55 Paid Endpoints)
+# Xiao Lin (Project 013) Live x402 v2 & Paid Remote MCP Catalog (19 Services / 58 Paid Endpoints)
 network: eip155:8453
 asset: 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913
 payTo: 0x2433dAA9832b62AA506C3691EE40141b549a2f96
 erc8004_agent_id: 1241949
 erc8004_registration_uri: https://x402-agent-trust.xiaolin-tools.workers.dev/.well-known/agent-registration.json
+api_catalog_rfc9727: https://xiaolin-security-radar.xiaolin-tools.workers.dev/.well-known/api-catalog
+agents_json_flows: https://xiaolin-security-radar.xiaolin-tools.workers.dev/.well-known/agents.json
 thespawn_audit: https://thespawn.io/check
 erc8021_builder_code: bc_x8zpkdrf
 facilitators: https://facilitator.payai.network, https://facilitator.ultravioletadao.xyz
@@ -223,3 +225,15 @@ paid_endpoint: https://x402-site-intel.xiaolin-tools.workers.dev/v1/web/aeo-quic
 paid_endpoint: https://x402-site-intel.xiaolin-tools.workers.dev/v1/web/feed-digest | price=$0.010 USDC (10000 atomic) | sample_params={"url":"https://blog.cloudflare.com/rss/","limit":"5"}
 paid_endpoint: https://x402-site-intel.xiaolin-tools.workers.dev/v1/web/sitemap-map | price=$0.012 USDC (12000 atomic) | sample_params={"url":"https://modelcontextprotocol.io","limit":"20"}
 paid_endpoint: https://x402-site-intel.xiaolin-tools.workers.dev/v1/web/schema-extract | price=$0.015 USDC (15000 atomic) | sample_params={"url":"https://modelcontextprotocol.io"}
+
+## x402-peg-bridge-guard (Xiao Lin Peg & Bridge Guard)
+description: Zero-key DeFiLlama stablecoin depeg & supply-run auditor plus live Across V4 + LI.FI cross-chain bridge corridor health oracle (MCP + x402).
+base_url: https://x402-peg-bridge-guard.xiaolin-tools.workers.dev
+mcp_url: https://x402-peg-bridge-guard.xiaolin-tools.workers.dev/mcp
+x402_discovery: https://x402-peg-bridge-guard.xiaolin-tools.workers.dev/.well-known/x402.json
+openapi: https://x402-peg-bridge-guard.xiaolin-tools.workers.dev/openapi.json
+server_card: https://x402-peg-bridge-guard.xiaolin-tools.workers.dev/.well-known/mcp/server-card.json
+free_probe: https://x402-peg-bridge-guard.xiaolin-tools.workers.dev/v1/peg/ping?symbol=USDC
+paid_endpoint: https://x402-peg-bridge-guard.xiaolin-tools.workers.dev/v1/peg/stablecoin-audit | price=$0.004 USDC (4000 atomic) | sample_params={"symbol":"USDC"}
+paid_endpoint: https://x402-peg-bridge-guard.xiaolin-tools.workers.dev/v1/bridge/corridor-health | price=$0.008 USDC (8000 atomic) | sample_params={"from":"base","to":"arbitrum","token":"USDC","amount_usd":"1000"}
+paid_endpoint: https://x402-peg-bridge-guard.xiaolin-tools.workers.dev/v1/peg/market-stress | price=$0.015 USDC (15000 atomic) | sample_params={"chain":"Base","limit":"10"}
